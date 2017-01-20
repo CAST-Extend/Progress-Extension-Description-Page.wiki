@@ -16,7 +16,7 @@ The application boundary has Progress 4GL or OpenEdge applications.
 * Key notes: Base Version
 
 ## 1.2 Use cases
- 
+
 * Technology: Progress
 * Techno type: 4GL
 * KD: Yes
@@ -97,11 +97,18 @@ To analyze Progress 4GL or OpenEdge files Create a user defined UA job by Selec
 ## 4.3 Extension of Technology Coverage, with UA/UI
 In case of UA/UI, the Extension is extending technology coverage for CAST operations. The specifics below indicate how to operate such Extension.
 
-The source code for Progress need to be delivered with the following file extensions:
+The source code for Progress need to be delivered with the following file extensions
 
->Source Type< >Required Extension>
+| Source Type   | Required Extension|  Mandatory/Optional |  Fourth Header  |
+| ------------- | ----------------- |  ------------------ | -------------   |
+| Program Files |        *.p        |
+| Program Files |         *.w       |
+| Content Cell  | Content     Cell  |
 
-|       Source Type    |  Required Extension  | M/O (Mandatory/Optional  |  Comment  |
+
+
+Program files                     *.p
+           
 
 
 
