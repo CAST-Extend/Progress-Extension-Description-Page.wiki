@@ -101,13 +101,102 @@ The source code for Progress need to be delivered with the following file exten
 
 | Source Type   | Required Extension|  Mandatory/Optional |  Fourth Header  |
 | ------------- | ----------------- |  ------------------ | -------------   |
-| Program Files |        *.p        |
-| Program Files |         *.w       |
-| Content Cell  | Content     Cell  |
+| Program Files | *.p               |                     |                 |
+| Program Files | *.w               |                     |.w is for GUI programs |
+| Program Files | *.dp              |                     |.dp is for Designer Program   |
+| Program Files | *.r               |                     |.r is the object code   |
+| Program Files | *.x               |                     |.x is wanted for each .dp file   |
+| Class Files   | *.cls             |                     | OOABL - Not yet supported (as of v2.2.5)   |
+| Compiler XREF report   | *.xref   |                     | 1 .xref per .p .w and .dp program. Used to draw additional link.     Note : .xref.xml (available since 10.1B) are not managed   |
+| Database Files| *.df              |                     | 1 .df file per schema   |
+| StartUp procedures files (optional)   | *.su   | Optional   |   |
+| Include Files   | *.i   |   |   |
+| Include Files  |*.ic   |   |
+| Include Files  |*.inc   |   |
+| Include Files  | *.i4   |   |
+| Include Files  | *.im   |   |
+| Include Files  | *.in1  |   |
+| Global Variables   | *.var   | Optional   |
+
+### Pre-processors for UAs/UIs
+Preprocessing of source code is automated i.e. it is launched automatically before analysis.
+
+| Progress Version   | Supported   | Comment   |
+| -------------      | ----------------- |  ------------------ | -------------   |
+| V8   | Yes   | To be confirmed
+| V9   | Yes   | Sopra - CNAF : version V9.1D with patch sp8, Capgemini - AXA BRAZIL : version v9.0B (TBC, see .r with c:\DLC90B\gui\..)   |
+| V9.1D   | Yes*   | Starting from this release, application may use ABL (Advanced Business Language) in addition to legacy file types and syntax. See below qualification questions   |
+| V10 : OpenEdge 10.1x   | Yes*   |    |
+| v10 : OpenEdge 10.2.b08   | Yes*   | with a Progress DB. prospect (Clearstream ?) for CFA (june 2014), not tested yet
+OpenEdge 10.2B used at Altisource Labs, In use at Broadridge, not tested yet   |
+| V11: OpenEdge 11.x   | Yes*   | not tested yet   |
+| V11: OpenEdge 11.5   | Yes*   | OpenEdge 11.5 will be used at Altisource Labs (Q1 or Q2 2016)   |
+| Full list of versions at http://www.oehive.org/VersionHistory   |   | TODO; investigate OOABL structures, belonging to Progress OpenEdge ABL language   |
+
+# 5. What results can be expected
+Once the analysis/snapshot generation has completed. The following objects, links will be available in CAST Enlighten/TCC.
+
+## 5.1 Outputs
+No additional information is available
+
+## 5.2 Objects
+* Progress Program
+* Progress Procedure
+* Progress Function
+* Progress Work Table
+* Progress Global Variable
+* Progress Include File
+* Progress Temp Table
+* Progress Designer Program
+* Progress Buffer
+* Progress Database Table
+* Progress Database Table Field
+* Progress Database Table Index
+* Progress Frame
+* Progress Control Trigger
+* Progress Startup Program
+
+## 5.3 Links
+<image>
+
+## 5.4 Quality Rules
+Available list of rules Progress Metrics
+
+# 6. Known Limitations
+Nothing Specific
+
+## 6.1 Limitations
+* Client/Server Links
+* As other UA Language, our engine is not able to differentiate some links to Tables or Views. You must be aware that Progress analysis can include some false links to Progress Tables and Views.
+* Dead Code
+Progress Applications are usually often used by batches. If you notice some java .jar archives or shell scripts (*.sh; *.ksh), make sure you create an according job in order to create those files in your KB and complete missing links with a Reference Finder.
+* Poor quality model. Could be enhanced with suggestions from Prolint parser.
+
+## 6.2 Possible evolutions
+Prolint rules integration
+
+# 7. Components Present in the Package
+The following list indicates all the elements/components of the technical package.
+* ProgressMetaModel.xml : This file contains information that the Universal Analyzer uses when analyzing the source code of your language - this includes:
+  * Object definition (what objects will be identified, will they be stored in the CAST Analysis Service, can they be displayed in CAST Enlighten…)
+  * Link definition (what links will be identified, will they be stored in the CAST Analysis Service, can they be displayed in CAST Enlighten…)
+* ProgressLanguagePattern.xml : This file contains the information about how to actually analyze the language. To define how to analyze a language, you need to define the following elements in the file:
+  * Where the language starts/stops in a file; useful when several languages are mixed together in a file
+  * How comments are defined
+  * How strings are defined
+  * All the reserved keywords
+  * All the types of objects and the patterns used to find these objects in the source code
+  * Embedded SQL (if it exists) start and end tags
+* ProgressCastMetrics.xml : This file is used to define custom grep based metrics using regular expressions.
+* ProgressInformationTracking.xml : This file is used to reduce the number of incorrect links that may be detected when you run the CAST Universal Analyzer on your newly defined language. i.e. it allows you to refine the link search scope
+* InstallScripts Folder : This folder contains the Metric Tree and SQL functions
+
+# 8. Version of Documentation Used
+Version 2.1 of "Extension - Template description page" is used for this document.
+         
 
 
 
-Program files                     *.p
            
 
 
