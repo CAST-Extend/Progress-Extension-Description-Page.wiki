@@ -29,30 +29,20 @@ The application boundary has Progress 4GL or OpenEdge applications.
 ## 2.1 CAST AIP Compatibility
 The following table gives list of CAST AIP configuration where Extension has been implemented: 
 
-* CAST AIP release: 7.3.x Where X>=7.3.6
-* Has previously worked for: Yes
-* In version of Extension: Current (1.0.0 base version)
-
----
-* CAST AIP release: 8.x
-* Has previously worked for: Yes
-* In version of Extension: Current (1.0.0 base version)
-
----
-
-* CAST AIP release: Quality Rules
-* Has previously worked for: Yes
-* In version of Extension: Current (1.0.0 base version)
+|CAST AIP Release   | Has previously worked |  In version of Extension |
+| ------------- | ----------------- |  ------------------ | -------------   |
+| 7.3.x Where X>=7.3.6  | Yes   | Current version (V1.0.0)   |
+| 8.x   | Yes   | Current version (V1.0.0)   |
+| Quality Rules   | No   | 
 
 ## 2.2 Other technology compatibility
 No additional information available
 
 ## 2.3 Recent implementation 
 
-* Date: Sept 21 2016
-* CAST version: 8.1.0
-* Extension version: 1.0.0
-* Key notes: None
+| Date   | CAST version |  Extension version | Key notes   |
+| ------------- | ----------------- |  ------------------ | -------------   |
+| September 2016   | 8.1.0   | 1.0.0   |    |
  
 # 3. Prerequisites & Installation
 
@@ -99,7 +89,7 @@ In case of UA/UI, the Extension is extending technology coverage for CAST opera
 
 The source code for Progress need to be delivered with the following file extensions
 
-| Source Type   | Required Extension|  Mandatory/Optional |  Fourth Header  |
+| Source Type   | Required Extension|  Mandatory/Optional |  Comment  |
 | ------------- | ----------------- |  ------------------ | -------------   |
 | Program Files | *.p               |                     |                 |
 | Program Files | *.w               |                     |.w is for GUI programs |
@@ -192,13 +182,4 @@ The following list indicates all the elements/components of the technical packag
 * InstallScripts Folder : This folder contains the Metric Tree and SQL functions
 
 # 8. Version of Documentation Used
-Version 2.1 of "Extension - Template description page" is used for this document.
-         
-
-
-
-           
-
-
-
-  
+Version 2.1 of "Extension - Template description page" is used for this document.  
