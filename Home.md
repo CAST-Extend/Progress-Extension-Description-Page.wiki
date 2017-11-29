@@ -6,8 +6,8 @@ Welcome to the Progress-Extension-Description-Page wiki!
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.
 
 # 1. Description
-This extension analyzes Progress 4GL or OpenEdge applications. The Extension should be used in the following situation:
-The application boundary has Progress 4GL or OpenEdge applications.
+This extension analyzes **Progress 4GL** aka **Progress OpenEdge** applications. The extension should be used in the following situation:
+The application boundary has Progress 4GL or Progress OpenEdge source code, but only few OOABL (see limitation below).
 
 ## 1.1 Version
 
@@ -87,31 +87,31 @@ To analyze Progress 4GL or OpenEdge files Create a user defined UA job by Selec
 ## 4.3 Extension of Technology Coverage, with UA/UI
 In case of UA/UI, the Extension is extending technology coverage for CAST operations. The specifics below indicate how to operate such Extension.
 
-The source code for Progress need to be delivered with the following file extensions
+The source code for Progress need to be delivered with the following file extensions:
 
-| Source Type   | Required Extension|  Mandatory/Optional |  Comment  |
-| ------------- | ----------------- |  ------------------ | -------------   |
-| Program Files | *.p               |                     |                 |
-| Program Files | *.w               |                     |.w is for GUI programs |
-| Program Files | *.dp              |                     |.dp is for Designer Program   |
-| Program Files | *.r               |                     |.r is the object code   |
-| Program Files | *.x               |                     |.x is wanted for each .dp file   |
-| Class Files   | *.cls             |                     | OOABL - Not yet supported (as of v2.2.5)   |
-| Compiler XREF report   | *.xref   |                     | 1 .xref per .p .w and .dp program. Used to draw additional link.     Note : .xref.xml (available since 10.1B) are not managed   |
-| Database Files| *.df              |                     | 1 .df file per schema   |
-| StartUp procedures files (optional)   | *.su   | Optional   |   |
-| Include Files   | *.i   |   |   |
-| Include Files  |*.ic   |   |
-| Include Files  |*.inc   |   |
-| Include Files  | *.i4   |   |
-| Include Files  | *.im   |   |
-| Include Files  | *.in1  |   |
-| Global Variables   | *.var   | Optional   |
+| Source Type   | Required Extension|  Mandatory/Optional |  Comment                                                   |
+| ------------- | ----------------- |  ------------------ | ---------------------------------------------------------- |
+| Program Files | *.p               |                     |                                                            |
+| Program Files | *.w               |                     |.w is for GUI programs                                      |
+| Program Files | *.dp              |                     |.dp is for Designer Program                                 |
+| Program Files | *.r               |                     |.r is the object code                                       |
+| Program Files | *.x               |                     |.x is wanted for each .dp file                              |
+| Class Files   | *.cls             |                     | OOABL - Not yet supported (as of v2.2.5)                   |
+| Compiler XREF report   | *.xref   |                     | 1 .xref per .p .w and .dp program. Used to draw additional link.     Note : .xref.xml (available since 10.1B) are not managed                                                     |
+| Database Files| *.df              |                     | 1 .df file per schema                                      |
+| StartUp procedures files          | *.su   | Optional   |   |
+| Include Files                     | *.i    |            |   |
+| Include Files                     |*.ic    |            |   |
+| Include Files                     |*.inc   |            |   | 
+| Include Files                     | *.i4   |            |   |
+| Include Files                     | *.im   |            |   |
+| Include Files                     | *.in1  |            |   |
+| Global Variables                  | *.var  | Optional   |   |
 
 ### Pre-processors for UAs/UIs
 Preprocessing of source code is automated i.e. it is launched automatically before analysis.
 
-| Progress Version   | Supported   | Comment   |
+| Progress Version   | Supported         | Comment   |
 | -------------      | ----------------- |  ------------------ | -------------   |
 | V8   | Yes   | To be confirmed
 | V9   | Yes   | Sopra - CNAF : version V9.1D with patch sp8, Capgemini - AXA BRAZIL : version v9.0B (TBC, see .r with c:\DLC90B\gui\..)   |
@@ -129,7 +129,7 @@ Once the analysis/snapshot generation has completed. The following objects, li
 ## 5.1 Outputs
 No additional information is available
 
-## 5.2 Objects
+## 5.2 Object types
 * Progress Program
 * Progress Procedure
 * Progress Function
@@ -153,7 +153,7 @@ No additional information is available
 Available list of rules Progress Metrics
 
 # 6. Known Limitations
-Nothing Specific
+OOABL is not supported. Source code (.cls source file) will be ignored.
 
 ## 6.1 Limitations
 * Client/Server Links
