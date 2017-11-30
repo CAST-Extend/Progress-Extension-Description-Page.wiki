@@ -27,8 +27,8 @@ The application boundary has Progress 4GL or Progress OpenEdge source code, but 
 ## 2.0 Language versions compatibility
 
 | Progress Version   | Supported   | Comment             |
-| -------------      | ----------- |  ------------------ | -------------   |
-| V8                 | Yes         | To be confirmed
+| -------------      | ----------- |  ------------------ |
+| V8                 | Yes         | To be confirmed     |
 | V9                 | Yes         | Sopra - CNAF : version V9.1D with patch sp8, Capgemini        
 AXA BRAZIL : version v9.0B (TBC, see .r with c:\DLC90B\gui\..)   |
 | V9.1D              | Yes*      | Starting from this release, application may use ABL (Advanced Business Language) in addition to legacy file types and syntax. See below qualification questions   |
