@@ -29,15 +29,12 @@ The application boundary has Progress 4GL or Progress OpenEdge source code, but 
 | Progress Version   | Supported   | Comment             |
 | -------------      | ----------- |  ------------------ |
 | V8                 | Yes         | To be confirmed     |
-| V9                 | Yes         | Sopra - CNAF : version V9.1D with patch sp8, Capgemini        
-AXA BRAZIL : version v9.0B (TBC, see .r with c:\DLC90B\gui\..)   |
+| V9                 | Yes         | S.../C... : version V9.1D with patch sp8, C......./A.. BRAZIL : version v9.0B (TBC, see .r with c:\DLC90B\gui\..)   |
 | V9.1D              | Yes*      | Starting from this release, application may use ABL (Advanced Business Language) in addition to legacy file types and syntax. See below qualification questions   |
 | V10 : OpenEdge 10.1x      | Yes*   |                                      |
-| v10 : OpenEdge 10.2.b08   | Yes*   | with a Progress DB. prospect for CFA (june 2014), not tested yet
-OpenEdge 10.2B used at Altisource Labs        
-In use at Broadridge |
+| v10 : OpenEdge 10.2.b08   | Yes*   | with a Progress DB. prospect for CFA (june 2014), not tested yet OpenEdge 10.2B used at A... Labs + In use at B... |
 | V11: OpenEdge 11.x   | Yes*        | not tested yet   |
-| V11: OpenEdge 11.5   | Yes*        | OpenEdge 11.5 in use Altisource Labs (Q4 2016)   |
+| V11: OpenEdge 11.5   | Yes*        | OpenEdge 11.5 in use A... Labs (Q4 2016)   |
 | V11: OpenEdge 11.6   | Yes*        | not tested yet   |
 | V11: OpenEdge 11.7   | Yes*        | not tested yet   |
 | Full list of versions at http://www.oehive.org/VersionHistory   |   | TODO; investigate OOABL structures, belonging to Progress OpenEdge ABL language   |
