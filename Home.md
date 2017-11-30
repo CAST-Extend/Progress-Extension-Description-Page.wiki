@@ -37,9 +37,11 @@ The application boundary has Progress 4GL or Progress OpenEdge source code, but 
 | V11: OpenEdge 11.5   | Yes*        | OpenEdge 11.5 in use A... Labs (Q4 2016)   |
 | V11: OpenEdge 11.6   | Yes*        | not tested yet   |
 | V11: OpenEdge 11.7   | Yes*        | not tested yet   |
-| Full list of versions at http://www.oehive.org/VersionHistory   |   | TODO; investigate OOABL structures, belonging to Progress OpenEdge ABL language   |
 
-Yes * : means legacy source code (Progress 4GL) is supported, but new OOABL files (classes) are not currently supported : you can go for a partial analysis (ignoring the .cls source code) if this makes sense in the specific context.
+Yes * : means legacy source code (Progress 4GL) is supported, but new OOABL files (classes) are not supported : you can go for a partial analysis (ignoring the .cls source code) if this makes sense in the specific context.
+
+Full list of versions at http://www.oehive.org/VersionHistory        
++ https://en.wikipedia.org/wiki/OpenEdge_Advanced_Business_Language#History
 
 ## 2.1 CAST AIP Compatibility
 
