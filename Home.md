@@ -43,6 +43,30 @@ Yes * : means legacy source code (Progress 4GL) is supported, but new OOABL file
 Full list of versions at http://www.oehive.org/VersionHistory        
 + https://en.wikipedia.org/wiki/OpenEdge_Advanced_Business_Language#History
 
+
+### Qualification process
+The language version alone is not sufficient to qualify an application for this extension, due to limitation on new syntax.
+The below list of checks and tests helps assess the gaps between an application and this extension capabilities.
+
+| item   | Question                                       | Comment                     |
+| -------|----------------------------------------------- |---------------------------- |
+| #1     | version of Progress 4GL / OpenEdge             | check if the version has been encountered already (using above "Language versions compatibility" table) |
+| #2     | available file extensions                      | compare with Source Code Delivery Instruction table above, and detect gaps : list the file types that current UA profile does not manage (unless they can be mapped to an existing extension). For instance availability of Compiler XREF report in .xrf file format (instead of new .xml.xref format)  |
+| #3     | usage of unsupported features - PP             | &IF, &THEN, &ELSEIF, &ELSE and &ENDIF preprocessor directive : for inclusion of blocks of code to compile                                                |
+| #4     | usage of new unsupported features              | Since v9.1D, Progress introduced the following noticeable changes, that may affect the ability to analyse with current version of the UA package (as of v2.2.5)
+2005 10.1A OOABL, Events in batch mode, ProDataSet read/write xml
+2007 10.1B double colon notation, Indeterminate arrays, XML xref, OOABL strongly typed events, OOABL overloading
+2008 10.1C throw/catch/finally.
+2008 10.2A ABL GUI for .NET, Structured error handling, Stream, OOABL static members, OOABL interface properties, OOABL array support, XML read/write enhancements,
+ProDataSet WHERE-STRING
+2009 10.2B OOABL abstract classes, OOABL reflection updates.
+2011 11.0 Table-scan, JSON built-in objects, Temp-table blocking from funVSTs, ProDataSet infer relations from XML, OOABL interface inheritance, OOABL dynamic property accessors
+2013 11.3 REST and Mobile, block-level undo, throw, ABL single-run, dynamic access to built-ins
+2014 11.5 PASOE (Pacific Application Server for OpenEdge)             |
+| #5     | sharing current metamodel and language pattern | A SME could check the accuracy of the UA profile with the sources he knows without proceeding with an actual analysis           |
+| #6     | sharing current metamodel and language pattern | For a quick test. Using UA Assistant on preprocessed source code is the best advice : allow to check for correct artifact detection, with side by side view on detected objects + links and source code                                                 |
+
+
 ## 2.1 CAST AIP Compatibility
 
 This extension is compatible with **all AIP versions from 7.3.6 to 8.2.6**, and will be also in future versions.
