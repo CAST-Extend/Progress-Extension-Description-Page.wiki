@@ -42,9 +42,11 @@ In use at Broadridge |
 | V11: OpenEdge 11.7   | Yes*        | not tested yet   |
 | Full list of versions at http://www.oehive.org/VersionHistory   |   | TODO; investigate OOABL structures, belonging to Progress OpenEdge ABL language   |
 
+Yes * : means legacy source code (Progress 4GL) is supported, but new OOABL files (classes) are not currently supported : you can go for a partial analysis (ignoring the .cls source code) if this makes sense in the specific context.
+
 ## 2.1 CAST AIP Compatibility
 
-This extension is compatible with all AIP versions from 7.3.6 to 8.2.6, and will be also in future versions.
+This extension is compatible with **all AIP versions from 7.3.6 to 8.2.6**, and will be also in future versions.
 It relies on Universal Analyzer and Extension SDK.
 
 # Supported DBMS servers
