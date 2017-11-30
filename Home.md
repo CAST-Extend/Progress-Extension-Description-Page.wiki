@@ -76,28 +76,10 @@ The following table gives the complete list of technical prerequisites to be me
  
 ## 3.2. Installation Instructions
 * Download the extension from CAST Extension Downloader
-  * The CAST Extension Downloader is provided along with the CAST Installation
-* Install with CAST Server Manager
-  * Installing an extension with new CAST Schemas
-    * Launch CAST Server Manager from windows start menu and connect to the CAST Storage Service or commercial RDBMS that   is hosting your existing CAST schemas.
-    * Click Schema Installation or Database Installation on the toolbar
-    * Select either Application Analytics platform installation or Additional Analysis platform as per your requirements, then click Next.
-    * If you have downloaded any extensions with the CAST Extension Downloader (i.e. you have extensions located in %PROGRAMDATA%\CAST\CAST\Extensions), you will see Select Extension to Install view
-    * You now need to choose the Version you would like to install with CAST Server Manager. To do so use the drop down list in the Version column
-    * Once extension is selected for installation, click the Next button to continue.
-    * The CAST schema installation options will now be displayed.
-    * Click to Proceed to start the installation.
-    * On completion of the CAST schema installation process, your chosen extensions will also have been installed
-* Installing an extension with existing CAST schemas
-  * Launch CAST Server Manager from the Windows Start menu and connect to the CAST Storage Service or commercial RDBMS that is hosting your existing CAST schemas.
-  * Existing CAST schemas are listed in the CAST Server Manager window - if they have been installed as a "combined" installation (i.e. all at the same time) then they will be grouped together. Schemas that have been installed separately, will be listed separately.
-  * You must install the extensions to all the schemas used by your target Application
-Simply right click the "combined group" schema and then select Manage Extensions, you will see Select Extension to Install view
-  * You now need to choose the Version you would like to install with CAST Server Manager. To do so use the drop down list in the Version column
-  * Once extension is selected for installation, click the Next button to continue
-  * The CAST schema installation options will now be displayed
-  * Click to Proceed to start the installation
-  * On completion of the CAST schema installation process, your chosen extensions will also have been installed
+* With Server Manager, Manage Extension and select the last version of "**_Technology Extension for Progress_**"
+* for AIP 8.0  8.2.x, Edit Dashboard Service and Import Assessment Model (from CENTRAL to MNG schema)
+ * No more required with AIP 8.3+
+
 
 # 4. How to use
 
