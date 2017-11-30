@@ -143,7 +143,59 @@ No additional information is available
 <image>
 
 ## 5.4 Quality Rules
-Available list of rules Progress Metrics
+
+### List of quality rules - per technical criteria
+
+| 61001       | Architecture - Multi-Layers and Data Access                                                   | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2400120     | Progress: Avoid External Procedures with a high Fan-out                                       |
+| 2400122     | Progress: Avoid Internal Procedures with a high Fan-out                                       |
+| 2400124     | Progress: Avoid Functions with a high Fan-out                                                 |
+| 2400126     | Progress: Avoid External Procedures with a high Fan-in                                        |
+| 2400128     | Progress: Avoid Internal Procedures with a high Fan-in                                        |
+| 2400130     | Progress: Avoid Functions with a high Fan-in                                                  |
+
+| 66009       | Architecture - Reuse                                                                          | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2400160     | Avoid Too Many Copy Pasted Artifacts (Progress custom params)                                 |
+
+| 61009       | Complexity - Algorithmic and Control Structure Complexity                                     | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2400180     | Progress: Avoid External Procedures with High Cyclomatic Complexity                           |
+| 2400182     | Progress: Avoid Internal Procedures with High Cyclomatic Complexity                           |
+| 2400184     | Progress: Avoid Functions with High Cyclomatic Complexity                                     |
+
+| 61027       | Dead code (static)                                                                            | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2400320     | Progress: Avoid unreferenced External Procedures                                              |
+| 2400322     | Progress: Avoid unreferenced Internal Procedures                                              |
+| 2400324     | Progress: Avoid unreferenced Functions                                                        |
+| 2400326     | Progress: Avoid unreferenced Tables                                                           |
+
+| 61028       | Documentation - Volume of Comments                                                            | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2400530     | Progress: Avoid undocumented External Procedures                                              |
+| 2400532     | Progress: Avoid undocumented Internal Procedures                                              |
+| 2400534     | Progress: Avoid undocumented Functions                                                        |
+| 2400536     | Progress: Avoid External Procedures with a low comment/code ratio                             |
+| 2400538     | Progress: Avoid Internal Procedures with a low comment/code ratio                             |
+| 2400540     | Progress: Avoid Functions with a low comment/code ratio                                       |
+
+| 61019       | Efficiency - SQL and Data Handling Performance                                                | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2400560     | Progress: Avoid tables not having at an index                                                 |
+| 2400562     | Progress: Avoid Temp Table without no-undo statement                                          |
+
+| 61022       | Volume - Number of Components                                                                 | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2400860     | Progress: Avoid External procedures with too many internal procedures                         |
+
+| 61023       | Volume - Number of LOC                                                                        | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2400880     | Progress: Avoid large External Procedures - too many Lines of Code                            |
+| 2400882     | Progress: Avoid large Internal Procedures - too many Lines of Code                            |
+| 2400884     | Progress: Avoid large Functions - too many Lines of Code                                      |
+
 
 # 6. Known Limitations
 OOABL is not supported. Source code (.cls source file) will be ignored.
