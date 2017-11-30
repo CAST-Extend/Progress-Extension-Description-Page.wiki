@@ -6,8 +6,8 @@ Welcome to the Progress-Extension-Description-Page wiki!
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.
 
 # 1. Description
-This extension analyzes **Progress 4GL** aka **Progress OpenEdge** applications. The extension should be used in the following situation:
-The application boundary has Progress 4GL or Progress OpenEdge source code, but no or only very few OOABL (see limitation below).
+This extension analyzes **Progress 4GL** aka **OpenEdge ABL** applications. The extension should be used in the following situation:
+The application boundary has Progress 4GL / OpenEdge ABL source code, but no or only very few OOABL code (see limitation below).
 
 ## 1.1 Version
 
@@ -15,7 +15,7 @@ The application boundary has Progress 4GL or Progress OpenEdge source code, but 
 
 ## 1.2 Use cases
 
-* Technology: Progress
+* Technology: Progress 4GL / OpenEdge ABL
 * Techno type: 4GL
 * KD: Yes
 * FP count: Yes
@@ -50,7 +50,7 @@ The below list of checks and tests helps assess the gaps between an application 
 
 | item   | Question                                       | Comment                     |
 | -------|----------------------------------------------- |---------------------------- |
-| #1     | version of Progress 4GL / OpenEdge             | check if the version has been encountered already (using above "Language versions compatibility" table) |
+| #1     | version of Progress 4GL / OpenEdge ABL         | check if the version has been encountered already (using above "Language versions compatibility" table) |
 | #2     | available file extensions                      | compare with Source Code Delivery Instruction table above, and detect gaps : list the file types that current UA profile does not manage (unless they can be mapped to an existing extension). For instance availability of Compiler XREF report in .xrf file format (instead of new .xml.xref format)  |
 | #3     | usage of unsupported features - PP             | &IF, &THEN, &ELSEIF, &ELSE and &ENDIF preprocessor directive : for inclusion of blocks of code to compile                                                |
 | #4     | usage of new unsupported features              | Since v9.1D, Progress introduced the following noticeable changes, that may affect the ability to analyse with current version of the UA package (as of v2.2.5)
@@ -248,7 +248,7 @@ The following list indicates all the elements/components of the technical packag
   * Embedded SQL (if it exists) start and end tags
 * ProgressCastMetrics.xml : This file is used to define custom grep based metrics using regular expressions.
 * ProgressInformationTracking.xml : This file is used to reduce the number of incorrect links that may be detected when you run the CAST Universal Analyzer on your newly defined language. i.e. it allows you to refine the link search scope
-* InstallScripts Folder : This folder contains the Metric Tree and SQL functions
+* InstallScripts Folder : This folder contains the custom Metric Tree and PL/pgSQL functions for the quality rules
 
 # 8. Version of Documentation Used
 Version 2.1 of "Extension - Template description page" is used for this document.  
