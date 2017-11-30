@@ -75,10 +75,10 @@ The following table gives the complete list of technical prerequisites to be me
 * An installation of any compatible release of CAST AIP (see table above)
  
 ## 3.2. Installation Instructions
-* Download the extension from CAST Extension Downloader
-* With Server Manager, Manage Extension and select the last version of "**_Technology Extension for Progress_**"
-* for AIP 8.0  8.2.x, Edit Dashboard Service and Import Assessment Model (from CENTRAL to MNG schema)
-+ No more required with AIP 8.3+
+* **Download** the extension from CAST Extension Downloader
+* With Server Manager, **Manage Extension** and select the lastest version of "**_Technology Extension for Progress_**"
+* For AIP 8.0.x to 8.2.x, **Edit** Dashboard Service and **Import Assessment Model** (from CENTRAL to MNG schema)
+** This last step is no more required with AIP 8.3+
 
 
 # 4. How to use
