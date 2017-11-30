@@ -7,13 +7,11 @@ Welcome to the Progress-Extension-Description-Page wiki!
 
 # 1. Description
 This extension analyzes **Progress 4GL** aka **Progress OpenEdge** applications. The extension should be used in the following situation:
-The application boundary has Progress 4GL or Progress OpenEdge source code, but only few OOABL (see limitation below).
+The application boundary has Progress 4GL or Progress OpenEdge source code, but no or only very few OOABL (see limitation below).
 
 ## 1.1 Version
 
-* Version: 1.0.0
-* Date: 21 Sep 2016
-* Key notes: Base Version
+* Version: 2.2.6
 
 ## 1.2 Use cases
 
@@ -26,23 +24,47 @@ The application boundary has Progress 4GL or Progress OpenEdge source code, but 
 
 # 2. Compatibility
 
-## 2.1 CAST AIP Compatibility
-The following table gives list of CAST AIP configuration where Extension has been implemented: 
+## 2.0 Language versions compatibility
 
-|CAST AIP Release   | Has previously worked |  In version of Extension |
-| ------------- | ----------------- |  ------------------ | -------------   |
-| 7.3.x Where X>=7.3.6  | Yes   | Current version (V1.0.0)   |
-| 8.x   | Yes   | Current version (V1.0.0)   |
-| Quality Rules   | No   | 
+| Progress Version   | Supported   | Comment             |
+| -------------      | ----------- |  ------------------ | -------------   |
+| V8                 | Yes         | To be confirmed
+| V9                 | Yes         | Sopra - CNAF : version V9.1D with patch sp8, Capgemini        
+AXA BRAZIL : version v9.0B (TBC, see .r with c:\DLC90B\gui\..)   |
+| V9.1D              | Yes*      | Starting from this release, application may use ABL (Advanced Business Language) in addition to legacy file types and syntax. See below qualification questions   |
+| V10 : OpenEdge 10.1x      | Yes*   |                                      |
+| v10 : OpenEdge 10.2.b08   | Yes*   | with a Progress DB. prospect for CFA (june 2014), not tested yet
+OpenEdge 10.2B used at Altisource Labs        
+In use at Broadridge |
+| V11: OpenEdge 11.x   | Yes*        | not tested yet   |
+| V11: OpenEdge 11.5   | Yes*        | OpenEdge 11.5 in use Altisource Labs (Q4 2016)   |
+| V11: OpenEdge 11.6   | Yes*        | not tested yet   |
+| V11: OpenEdge 11.7   | Yes*        | not tested yet   |
+| Full list of versions at http://www.oehive.org/VersionHistory   |   | TODO; investigate OOABL structures, belonging to Progress OpenEdge ABL language   |
+
+## 2.1 CAST AIP Compatibility
+
+This extension is compatible with all AIP versions from 7.3.6 to 8.2.6, and will be also in future versions.
+It relies on Universal Analyzer and Extension SDK.
+
+# Supported DBMS servers
+
+This extension is compatible with the following DBMS servers (hosting the Analysis Service):
+
+| CAST AIP release       | CSS2 | Oracle | Microsoft |
+| -----------------------|:----:|:------:|:--------: |
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
 
 ## 2.2 Other technology compatibility
 No additional information available
 
-## 2.3 Recent implementation 
+## 2.3 Recent implementations 
 
-| Date   | CAST version |  Extension version | Key notes   |
-| ------------- | ----------------- |  ------------------ | -------------   |
-| September 2016   | 8.1.0   | 1.0.0   |    |
+| Date             | CAST version |  Extension version | Key notes     |
+| ---------------- | ------------ |  ----------------- | ------------- |
+| November 2017    | 8.1.0        | 1.0.0-funcrel      |  see BBA      |
+| September 2016   | 8.1.0        | 2.2.6              |  see Dhiraj   |
+| xxx 2017         | 8.2.5        | 2.2.6              |  see Shruthi  |
  
 # 3. Prerequisites & Installation
 
@@ -111,18 +133,6 @@ The source code for Progress need to be delivered with the following file exten
 ### Pre-processors for UAs/UIs
 Preprocessing of source code is automated i.e. it is launched automatically before analysis.
 
-| Progress Version   | Supported         | Comment   |
-| -------------      | ----------------- |  ------------------ | -------------   |
-| V8   | Yes   | To be confirmed
-| V9   | Yes   | Sopra - CNAF : version V9.1D with patch sp8, Capgemini - AXA BRAZIL : version v9.0B (TBC, see .r with c:\DLC90B\gui\..)   |
-| V9.1D   | Yes*   | Starting from this release, application may use ABL (Advanced Business Language) in addition to legacy file types and syntax. See below qualification questions   |
-| V10 : OpenEdge 10.1x   | Yes*   |    |
-| v10 : OpenEdge 10.2.b08   | Yes*   | with a Progress DB. prospect (Clearstream ?) for CFA (june 2014), not tested yet
-OpenEdge 10.2B used at Altisource Labs, In use at Broadridge, not tested yet   |
-| V11: OpenEdge 11.x   | Yes*   | not tested yet   |
-| V11: OpenEdge 11.5   | Yes*   | OpenEdge 11.5 will be used at Altisource Labs (Q1 or Q2 2016)   |
-| Full list of versions at http://www.oehive.org/VersionHistory   |   | TODO; investigate OOABL structures, belonging to Progress OpenEdge ABL language   |
-
 # 5. What results can be expected
 Once the analysis/snapshot generation has completed. The following objects, links will be available in CAST Enlighten/TCC.
 
@@ -157,13 +167,13 @@ OOABL is not supported. Source code (.cls source file) will be ignored.
 
 ## 6.1 Limitations
 * Client/Server Links
-* As other UA Language, our engine is not able to differentiate some links to Tables or Views. You must be aware that Progress analysis can include some false links to Progress Tables and Views.
+* As other UA Languages, our engine is not able to differentiate some links to Tables or Views. You must be aware that Progress analysis can include some false links to Progress Tables and Views.
 * Dead Code
 Progress Applications are usually often used by batches. If you notice some java .jar archives or shell scripts (*.sh; *.ksh), make sure you create an according job in order to create those files in your KB and complete missing links with a Reference Finder.
-* Poor quality model. Could be enhanced with suggestions from Prolint parser.
+* Poor quality model (only 24 quality rules, only 2 specific rules). Could be enhanced see Possible evolutions below.
 
 ## 6.2 Possible evolutions
-Prolint rules integration
+* Prolint rules integration (80-100 quality rules, computed by Prolint, to be be integration automatically from .csv files to AIP) 
 
 # 7. Components Present in the Package
 The following list indicates all the elements/components of the technical package.
