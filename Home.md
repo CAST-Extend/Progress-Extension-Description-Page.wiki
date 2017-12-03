@@ -53,8 +53,7 @@ The below list of checks and tests helps assess the gaps between an application 
 | #1     | version of Progress 4GL / OpenEdge ABL         | check if the version has been encountered already (using above "Language versions compatibility" table) |
 | #2     | available file extensions                      | compare with Source Code Delivery Instruction table above, and detect gaps : list the file types that current UA profile does not manage (unless they can be mapped to an existing extension). For instance availability of Compiler XREF report in .xrf file format (instead of new .xml.xref format)  |
 | #3     | usage of unsupported features - PP             | &IF, &THEN, &ELSEIF, &ELSE and &ENDIF preprocessor directive : for inclusion of blocks of code to compile                                                |
-| #4     | usage of new unsupported features              | Since v9.1D, Progress introduced the following noticeable changes, that may affect the ability to analyse with current version of the UA package (as of v2.2.5)
-2005 10.1A OOABL, Events in batch mode, ProDataSet read/write xml
+| #4     | usage of new unsupported features              | Since v9.1D, Progress introduced the following noticeable changes, that may affect the ability to analyse with current version of the UA package (as of v2.2.5)    2005 10.1A OOABL, Events in batch mode, ProDataSet read/write xml
 2007 10.1B double colon notation, Indeterminate arrays, XML xref, OOABL strongly typed events, OOABL overloading
 2008 10.1C throw/catch/finally.
 2008 10.2A ABL GUI for .NET, Structured error handling, Stream, OOABL static members, OOABL interface properties, OOABL array support, XML read/write enhancements, ProDataSet WHERE-STRING
