@@ -57,8 +57,7 @@ The below list of checks and tests helps assess the gaps between an application 
 2005 10.1A OOABL, Events in batch mode, ProDataSet read/write xml
 2007 10.1B double colon notation, Indeterminate arrays, XML xref, OOABL strongly typed events, OOABL overloading
 2008 10.1C throw/catch/finally.
-2008 10.2A ABL GUI for .NET, Structured error handling, Stream, OOABL static members, OOABL interface properties, OOABL array support, XML read/write enhancements,
-ProDataSet WHERE-STRING
+2008 10.2A ABL GUI for .NET, Structured error handling, Stream, OOABL static members, OOABL interface properties, OOABL array support, XML read/write enhancements, ProDataSet WHERE-STRING
 2009 10.2B OOABL abstract classes, OOABL reflection updates.
 2011 11.0 Table-scan, JSON built-in objects, Temp-table blocking from funVSTs, ProDataSet infer relations from XML, OOABL interface inheritance, OOABL dynamic property accessors
 2013 11.3 REST and Mobile, block-level undo, throw, ABL single-run, dynamic access to built-ins
