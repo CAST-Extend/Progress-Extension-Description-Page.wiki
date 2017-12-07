@@ -213,7 +213,7 @@ No additional information is available
 
 
 # 6. Known Limitations
-OOABL is not supported. Source code (.cls source file) will be ignored.
+OOABL is not supported. Source code (.cls source files) will be ignored.
 
 ## 6.1 Limitations
 * Client/Server Links
@@ -223,7 +223,7 @@ Progress Applications are usually often used by batches. If you notice some java
 * Poor quality model (only 24 quality rules, only 2 specific rules). Could be enhanced see Possible evolutions below.
 
 ## 6.2 Possible evolutions
-* Prolint rules integration (80-100 quality rules, computed by Prolint, to be be integration automatically from .csv files to AIP) 
+* Prolint rules integration (80-100 quality rules, computed by Prolint, to be integrated automatically from .csv files to AIP) thanks to the tooling [Tooling for third party analyzer integration](https://github.com/CAST-Extend/com.castsoftware.labs.3rdparty.csv.integration/wiki)
 
 # 7. Components Present in the Package
 The following list indicates all the elements/components of the technical package.
