@@ -256,10 +256,14 @@ No additional information is available
 OOABL is not supported. Source code (.cls source files) will be ignored.
 
 ## 6.1 Limitations
-* Client/Server Links
-* As other UA Languages, our engine is not able to differentiate some links to Tables or Views. You must be aware that Progress analysis can include some false links to Progress Tables and Views.
-* Dead Code
-Progress Applications are usually often used by batches. If you notice some java .jar archives or shell scripts (*.sh; *.ksh), make sure you create an according job in order to create those files in your KB and complete missing links with a Reference Finder.
+* **Preprocessor directives** are not supported.
+     This includes : [&IF, &THEN, &ELSEIF, &ELSE, and &ENDIF preprocessor directives](https://documentation.progress.com/output/ua/OpenEdge_latest/index.html#page/dvref%2F-if%2C--then%2C--elseif%2C--else%2C-and--endif-preproces.html%23)
+                     [&SCOPED-DEFINE preprocessor directive](https://documentation.progress.com/output/ua/OpenEdge_latest/index.html#page/dvref%2F-scoped-define-preprocessor-directive.html%23)
+* **Statement directives** not supported.
+    For instance, &ANALYZE-SUSPEND and &ANALYZE-RESUME statement directives are not supported. See 
+    As a consequence, alternative Progress Functions could be analyzed twice instead of once only.
+* Client/Server Links : as other UA Languages, our engine is not able to differentiate some links to Tables or Views. You must be aware that Progress OpenEdge analysis can include some false links to Progress Tables and Views.
+* Dead Code : Progress Applications are usually often used by batches. If you notice some java .jar archives or shell scripts (*.sh; *.ksh), make sure you create an according job in order to create those files in your KB and complete missing links with a Reference Finder.
 * Poor quality model (only 24 quality rules, only 2 specific rules). Could be enhanced see Possible evolutions below.
 
 ## 6.2 Possible evolutions
