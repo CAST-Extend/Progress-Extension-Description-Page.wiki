@@ -131,6 +131,46 @@ The source code for Progress need to be delivered with the following file exten
 ### Pre-processors for UAs/UIs
 Preprocessing of source code is automated i.e. it is launched automatically before analysis.
 
+
+## Source preparation and analysis configuration instructions
+none.        
+Progress source files will be analyzed where there live.
+
+
+## Analysis processing
+
+Analysis will be conducted as follow:       
+* The UA engine will run on the selected source code, and save Progress objects in the Analysis Service.
+  * This task produces a log file, accessible from CMS GUI, and important to check.            
+* At snapshot time, the framework will compute Progress quality rules for these object types.       
+  * This task writes records in mytriplet_local.dss_history table, important to check in case of issue.       
+
+## Checks to be performed upon analysis
+
+As for any analysis, the following checks must be performed in order to ensure correct results:       
+* Check the logs described above:
+  * Errors should be fixed.
+  * Warning messages should be explained or fixed        
+Following Warning message is harmless (and expected): you should ignore them         
+> Warning	MODULMSG ; Job execution	An unnamed object of type 'XXXXX' has been detected         
+
+Following Warning messages is harmful in some case: you should investigate them 
+> Warning	MODULMSG ; Job execution	Extension com.castsoftware.uc.progress has encountered an issue : 
+Internal problem.
+
+Following Warning messages are harmful in some case: you should investigate them         
+> Warning	MODULMSG ; Job execution	end of string ''' not found        
+> Warning	MODULMSG ; Job execution	File skipped : D:\CASTMS\Deploy_826\TC10\XQ\some progress source file.p
+
+* Check Analysis Unit content
+  * Check at least that the number of XQuery Module is equal with the DMT package content (number of .xq files)
+  * Check that you have a decent number of XQuery Function if you have Library Modules or Main Modules declaring XQuery Functions.
+In case of mismatch, there is likely a parsing error.
+    
+Sample AU content (to be replaced by correct one, for Progress):
+
+![Sample AU content with the 2 object types](https://github.com/CAST-Extend/com.castsoftware.uc.xquery/blob/master/XQuery%20AU%20content.png)
+
 # 5. What results can be expected
 Once the analysis/snapshot generation has completed. The following objects, links will be available in CAST Enlighten/TCC.
 
