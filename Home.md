@@ -14,6 +14,7 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 ## Version 2.2.6 Release Notes
 ## Version 2.3.0 Release Notes
 * Prolint results integration (+97 quality rules)
+* call links in end_application (restored, after loss in v2.2.6)
 * .pck fixes
 * Fixes in ProgressScope definition : repair the contextual param. not transfered in Assessment Model.
 * Fixes in Metric Tree (original Progress custom rules)
@@ -37,12 +38,12 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 | V8                 | Yes         | To be confirmed     |
 | V9                 | Yes         | S.../C... : version V9.1D with patch sp8, C......./A.. BRAZIL : version v9.0B (TBC, see .r with c:\DLC90B\gui\..)   |
 | V9.1D              | Yes*      | Starting from this release, application may use ABL (Advanced Business Language) in addition to legacy file types and syntax. See below qualification questions   |
-| V10 : OpenEdge 10.1x      | Yes*   |                                      |
-| v10 : OpenEdge 10.2.b08   | Yes*   | with a Progress DB. prospect for CFA (june 2014), not tested yet OpenEdge 10.2B used at A... Labs + In use at B... |
-| V11: OpenEdge 11.x   | Yes*        | not tested yet   |
-| V11: OpenEdge 11.5   | Yes*        | OpenEdge 11.5 in use A... Labs (Q4 2016)   |
-| V11: OpenEdge 11.6   | Yes*        | not tested yet   |
-| V11: OpenEdge 11.7   | Yes*        | not tested yet   |
+| OpenEdge 10.1x      | Yes*   |                                      |
+| OpenEdge 10.2.b08   | Yes*   | with a Progress DB. prospect for CFA (june 2014), not tested yet OpenEdge 10.2B used at A... Labs + In use at B... |
+| OpenEdge 11.x   | Yes*        | not tested yet   |
+| OpenEdge 11.5   | Yes*        | OpenEdge 11.5 in use A... Labs (Q4 2016)   |
+| OpenEdge 11.6   | Yes*        | not tested yet   |
+| OpenEdge 11.7   | Yes*        | not tested yet   |
 
 Yes * : means legacy source code (Progress 4GL) is supported, but new OOABL files (classes) are not supported : you can go for a partial analysis (ignoring the .cls source code) if this makes sense in the specific context.
 
@@ -66,7 +67,7 @@ The below list of checks and tests helps assess the gaps between an application 
 
 ## 2.1 CAST AIP Compatibility
 
-This extension is compatible with **all AIP versions from 7.3.6 to 8.2.6**, and will be also in future versions.
+This extension is compatible with **all AIP versions from 7.3.6 to 8.2.7**, and will be also in future versions.
 It relies on Universal Analyzer and Extension SDK.
 
 # Supported DBMS servers
@@ -87,7 +88,7 @@ No additional information available
 | November 2017    | 8.1.0        | 1.0.0-funcrel      |  see BBA      |
 | September 2016   | 8.1.0        | 2.2.6              |  see Dhiraj   |
 | xxx 2017         | 8.2.5        | 2.2.6              |  see Shruthi  |
-| January          | 8.2.7        | 2.3.0              |  see Ali      |
+| January 2018     | 8.2.7        | 2.3.0              |  see Ali      |
  
 # 3. Prerequisites & Installation
 
@@ -98,7 +99,7 @@ The following table gives the complete list of technical prerequisites to be me
  
 ## 3.2. Installation Instructions
 * **Download** the extension from CAST Extension Downloader
-* With Server Manager, **Manage Extension** and select the lastest version of "**_Technology Extension for Progress_**"
+* With Server Manager, **Manage Extension** and select the latest version of "**_Technology Extension for Progress OpenEdge ABL_**"
 * For AIP 8.0.x to 8.2.x, **Edit** Dashboard Service and **Import Assessment Model** (from CENTRAL to MNG schema)
 ** This last step is no more required with AIP 8.3+
 
