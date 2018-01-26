@@ -171,13 +171,13 @@ Following Warning messages are harmful in some case: you should investigate them
 > Warning	MODULMSG ; Job execution	File skipped : D:\CASTMS\Deploy_826\TC10\XQ\some progress source file.p
 
 * Check Analysis Unit content
-  * Check at least that the number of XQuery Module is equal with the DMT package content (number of .xq files)
-  * Check that you have a decent number of XQuery Function if you have Library Modules or Main Modules declaring XQuery Functions.
+  * Check at least that the number of *Files which contain source code* is equal with the DMT package content (total number of files matching the Progress files extensions)
+  * Check that you have a decent number of Progress Programs, match sum of .p and .w files analyzed.
 In case of mismatch, there is likely a parsing error.
     
-Sample AU content (to be replaced by correct one, for Progress):
+Sample AU content (accessible from CAST MS, Edit Analysis Unit, tab Execute):
 
-![Sample AU content with the 2 object types](https://github.com/CAST-Extend/com.castsoftware.uc.xquery/blob/master/XQuery%20AU%20content.png)
+![Sample AU content with all object types](https://github.com/CAST-Extend/com.castsoftware.uc.progress/blob/master/PGOE_AU_content.png)
 
 # 5. What results can be expected
 Once the analysis/snapshot generation has completed. The following objects, links will be available in CAST Enlighten/TCC.
@@ -203,7 +203,7 @@ No additional information is available
 * Progress Startup Program
 
 ## 5.3 Links
-<image>
+<image to be added>
 
 ## 5.4 Quality Rules
 
