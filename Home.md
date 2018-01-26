@@ -13,7 +13,7 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 
 ## Version 2.2.6 Release Notes
 ## Version 2.3.0 Release Notes
-* Prolint results integration (+97 quality rules)
+* Prolint results integration (+97 quality rules), when a PROLINT_CSV\a_prolint_results.csv file is delivered.
 * call links in end_application (restored, after loss in v2.2.6)
 * .pck fixes
 * Fixes in ProgressScope definition : repair the contextual param. not transfered in Assessment Model.
@@ -22,12 +22,15 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 
 ## 1.2 Use cases
 
-* Technology: Progress 4GL / OpenEdge ABL
-* Techno type: 4GL
-* KD: Yes
-* FP count: Yes
-* Sizing: Yes
-* Quality: Yes
+This extension provides the following support:
+* **Knowledge Discovery** : a green tick indicates that Impact Analysis within Enlighten is supported, as far as links accuracy permits
+* **Function Points (transactions)**: a green tick indicates that OMG Function Point counting and Transaction Risk Index are supported
+* **Sizing**: a green tick indicates that the quality model can measure technical sizes
+* **Quality**: a green tick indicates that a minimum set of Quality Rules exists
+
+| Knowledge Discovery | FP count  | Sizing | Quality |
+| ------------------- | --------- | ------ | ------- |
+| ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)| 
 
 # 2. Compatibility
 
