@@ -9,9 +9,15 @@ Welcome to the Progress-Extension-Description-Page wiki!
 This extension analyzes **Progress 4GL** aka **OpenEdge ABL** applications. The extension should be used in the following situation:
 The application boundary has Progress 4GL / OpenEdge ABL source code, but no or only very few OOABL code (see limitation below).
 
-## 1.1 Version
+## 1.1 Versions
 
-* Version: 2.2.6
+## Version 2.2.6 Release Notes
+## Version 2.3.0 Release Notes
+* Prolint results integration (+97 quality rules)
+* .pck fixes
+* Fixes in ProgressScope definition : repair the contextual param. not transfered in Assessment Model.
+* Fixes in Metric Tree (original Progress custom rules)
+* Fixes for Volume diags : VOL001 and LOC001
 
 ## 1.2 Use cases
 
@@ -81,6 +87,7 @@ No additional information available
 | November 2017    | 8.1.0        | 1.0.0-funcrel      |  see BBA      |
 | September 2016   | 8.1.0        | 2.2.6              |  see Dhiraj   |
 | xxx 2017         | 8.2.5        | 2.2.6              |  see Shruthi  |
+| January          | 8.2.7        | 2.3.0              |  see Ali      |
  
 # 3. Prerequisites & Installation
 
@@ -254,6 +261,8 @@ No additional information is available
 
 # 6. Known Limitations
 OOABL is not supported. Source code (.cls source files) will be ignored.
+Preprocessor adds tags at each run : only Add version is supported
+LoC metric is affected in case of .xref analysis (counted as regular code inside the .p .w .i source files)
 
 ## 6.1 Limitations
 * **Preprocessor directives** are not supported.
