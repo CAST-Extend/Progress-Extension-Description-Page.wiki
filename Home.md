@@ -271,11 +271,11 @@ No additional information is available
 
 
 # 6. Known Limitations
-OOABL is not supported. Source code (.cls source files) will be ignored.
-Preprocessor adds tags at each run : only Add version is supported
-LoC metric is affected in case of .xref analysis (counted as regular code inside the .p .w .i source files)
 
 ## 6.1 Limitations
+* **OOABL** is not supported. Source code (.cls source files) will be ignored.
+* LoC metric is affected in case of .xref analysis (counted as regular code inside the .p .w .i source files)
+* Preprocessor adds tags at each run analysis on same application version : only Add version is supported
 * **Preprocessor directives** are not supported.
      This includes : [&IF, &THEN, &ELSEIF, &ELSE, and &ENDIF preprocessor directives](https://documentation.progress.com/output/ua/OpenEdge_latest/index.html#page/dvref%2F-if%2C--then%2C--elseif%2C--else%2C-and--endif-preproces.html%23)
                      [&SCOPED-DEFINE preprocessor directive](https://documentation.progress.com/output/ua/OpenEdge_latest/index.html#page/dvref%2F-scoped-define-preprocessor-directive.html%23)
@@ -288,8 +288,9 @@ LoC metric is affected in case of .xref analysis (counted as regular code inside
 
 ## 6.2 Possible evolutions
 * Prolint rules integration (80-100 quality rules, computed by Prolint, to be integrated automatically from .csv files to AIP) thanks to the tooling [Tooling for third party analyzer integration](https://github.com/CAST-Extend/com.castsoftware.labs.3rdparty.csv.integration/wiki) --> DONE in v2.3.0
+* Move existing preprocessor and LanguagePattern to SDK-based parsing.
 * Move existing rules from MAv2 to SDK-based quality rules.
-* Study support of *.t files (triggers ?)
+* Add support of *.t files (schema trigger definition : TRIGGER PROCEDURE for ASSIGN|WRITE|DELETE ...)
 
 # 7. Components Present in the Package
 The following list indicates all the elements/components of the technical package.
