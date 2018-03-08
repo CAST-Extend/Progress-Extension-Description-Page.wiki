@@ -19,6 +19,11 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 * Fixes in ProgressScope definition : repair the contextual param. not transfered in Assessment Model.
 * Fixes in Metric Tree (original Progress custom rules)
 * Fixes for Volume diags : VOL001 and LOC001
+## Version 2.4.0 Release Notes
+* Prolint integration - exception handling
+* Prolint integration - Bookmark fixed
+* Prolint integration - multiple CSV file support
+* Prolint integration - automatic relocation of file path (from Prolint execution folder to AIP Deploy folder)
 
 ## 1.2 Use cases
 
