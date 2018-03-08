@@ -144,6 +144,8 @@ The source code for Progress need to be delivered with the following file exten
 | Include Files                     | *.in1  |            |   |
 | Global Variables                  | *.var  | Optional   |   |
 
+**Note** : unlisted file extensions will be ignored. A proper check need to be performed for each initial onboarding. If needed, and if applicable, an automated renaming should be performed (in order to take into account content of files with unlisted extension, thanks to renaming to a supported extension). 
+
 ### Pre-processors for UAs/UIs
 Preprocessing of source code is automated i.e. it is launched automatically before analysis.
 
@@ -285,7 +287,9 @@ LoC metric is affected in case of .xref analysis (counted as regular code inside
 * Poor quality model (only 24 quality rules, only 2 specific rules). Could be enhanced see Possible evolutions below.
 
 ## 6.2 Possible evolutions
-* Prolint rules integration (80-100 quality rules, computed by Prolint, to be integrated automatically from .csv files to AIP) thanks to the tooling [Tooling for third party analyzer integration](https://github.com/CAST-Extend/com.castsoftware.labs.3rdparty.csv.integration/wiki)
+* Prolint rules integration (80-100 quality rules, computed by Prolint, to be integrated automatically from .csv files to AIP) thanks to the tooling [Tooling for third party analyzer integration](https://github.com/CAST-Extend/com.castsoftware.labs.3rdparty.csv.integration/wiki) --> DONE in v2.3.0
+* Move existing rules from MAv2 to SDK-based quality rules.
+* Study support of *.t files (triggers ?)
 
 # 7. Components Present in the Package
 The following list indicates all the elements/components of the technical package.
