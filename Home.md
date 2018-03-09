@@ -107,10 +107,10 @@ The following table gives the complete list of technical prerequisites to be me
  
 ## 3.2. Installation Instructions
 * **Download** the extension from CAST Extension Downloader
-* if you don't plan to use Prolint rules, then it is recommended to **switch** as follow:
-   **move** to folder C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.uc.Progress.2.4.0\InstallScripts\Common\ADG
-   **rename** ADG_METRIC_TREE_UA_PROGRESS-NO-PROLINT.pc_ to ADG_METRIC_TREE_UA_PROGRESS-NO-PROLINT.pck
-   **rename** ADG_METRIC_TREE_UA_PROGRESS+PROLINT.pck to ADG_METRIC_TREE_UA_PROGRESS+PROLINT.pc_
+* if you don't plan to use Prolint rules, then it is recommended to **switch** as follow:    
+   **move** to folder C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.uc.Progress.2.4.0\InstallScripts\Common\ADG    
+   **rename** ADG_METRIC_TREE_UA_PROGRESS-NO-PROLINT.pc_ to ADG_METRIC_TREE_UA_PROGRESS-NO-PROLINT.pck    
+   **rename** ADG_METRIC_TREE_UA_PROGRESS+PROLINT.pck to ADG_METRIC_TREE_UA_PROGRESS+PROLINT.pc_    
    it will install only the Progress quality rules, in order to avoid the Prolint rules.
 * With Server Manager, **Manage Extension** and select the latest version of "**_Technology Extension for Progress OpenEdge ABL_**"
 * For AIP 8.0.x to 8.2.x, **Edit** Dashboard Service and **Import Assessment Model** (from CENTRAL to MNG schema)
