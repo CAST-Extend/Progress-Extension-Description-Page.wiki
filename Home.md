@@ -20,8 +20,8 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 * Fixes in Metric Tree (original Progress custom rules)
 * Fixes for Volume diags : VOL001 and LOC001
 ## Version 2.4.0 Release Notes
-* Prolint integration - exception handling
-* Prolint integration - Bookmark fixed
+* Prolint integration - exception handling (file not found in KB, rule not found in metamodel,...)
+* Prolint integration - Bookmark fixed (recomputed for processor tags)
 * Prolint integration - multiple CSV file support
 * Prolint integration - automatic relocation of file path (from Prolint execution folder to AIP Deploy folder)
 
@@ -75,7 +75,7 @@ The below list of checks and tests helps assess the gaps between an application 
 
 ## 2.1 CAST AIP Compatibility
 
-This extension is compatible with **all AIP versions from 7.3.6 to 8.2.7**, and will be also in future versions.
+This extension is compatible with **all AIP versions from 7.3.6 to 8.3.2**, and will be also in future versions.
 It relies on Universal Analyzer and Extension SDK.
 
 # Supported DBMS servers
@@ -97,6 +97,7 @@ No additional information available
 | September 2016   | 8.1.0        | 2.2.6              |  see Dhiraj   |
 | xxx 2017         | 8.2.5        | 2.2.6              |  see Shruthi  |
 | January 2018     | 8.2.7        | 2.3.0              |  see Ali      |
+| March 2018       | 8.3.2        | 2.4.0              |  see Arnaud   |
  
 # 3. Prerequisites & Installation
 
@@ -149,7 +150,7 @@ The source code for Progress need to be delivered with the following file exten
 | Include Files                     | *.in1  |            |   |
 | Global Variables                  | *.var  | Optional   |   |
 
-**Note** : unlisted file extensions will be ignored. A proper check need to be performed for each initial onboarding. If needed, and if applicable, an automated renaming should be performed (in order to take into account content of files with unlisted extension, thanks to renaming to a supported extension). 
+**Note** : unlisted file extensions will be ignored. A proper check need to be performed for each initial onboarding. If needed, and if applicable (same nature/syntax), an automated renaming of should be performed (in order to take into account content of files with unlisted extension, thanks to renaming to a supported extension). 
 
 ### Pre-processors for UAs/UIs
 Preprocessing of source code is automated i.e. it is launched automatically before analysis.
