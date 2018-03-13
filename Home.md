@@ -170,7 +170,7 @@ Analysis will be conducted as follow:
 ## Checks to be performed upon analysis - Prolint integration option
 By default the extension will search for .csv file in PROLINT_CSV folder.
 The application level extension will generate a log at following location:    
-    <LISA folder>\<application_id>\ApplicationExtensions.castlog
+    &lt;LISA folder&gt;\<application_id>\ApplicationExtensions.castlog
 
 The checks to perform are following:
 * Presence of Warnings along the log. These exceptions are also reported again at end of log as follow:
