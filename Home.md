@@ -1,6 +1,6 @@
-Welcome to the Progress-Extension-Description-Page wiki!
+Welcome to the **Progress OpenEdge ABL** extension description page wiki!
 
->Target audience: This document is to be used in the use of Extension made available by the Community of CAST Users "Progress Extension" by IT professionals experienced in operating CAST AIP platform for Application analysis.
+>Target audience: This document is to be used in the use of Extension made available by the Community of CAST Users "Progress OpenEdge ABL Extension" by IT professionals experienced in operating CAST AIP platform for Application analysis.
 
 ***
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.
@@ -124,12 +124,10 @@ The following table gives the complete list of technical prerequisites to be me
 Package and deliver your application (that includes source code which uses Progress 4GL or OpenEdge in the exact same way as you do for other extensions. Once the extension is installed, no further configuration changes are required before you can package your source code. Analyze your delivered application Progress 4GL or OpenEdge source code in the CAST Management Studio by creating a user defined UA job by Selecting Progress from the technology list. 
 
 ## 4.2 Analysis Strategy
-To analyze Progress 4GL or OpenEdge files Create a user defined UA job by Selecting Progress from the technology list. 
+To analyze Progress 4GL or OpenEdge files, you must **create** a user defined UA analysis unit by **selecting** Progress from the technology list.
 
 ## 4.3 Extension of Technology Coverage, with UA/UI
-In case of UA/UI, the Extension is extending technology coverage for CAST operations. The specifics below indicate how to operate such Extension.
-
-The source code for Progress need to be delivered with the following file extensions:
+The source code for Progress OpenEdge ABL need to be delivered with the following file extensions:
 
 | Source Type   | Required Extension|  Mandatory/Optional |  Comment                                                   |
 | ------------- | ----------------- |  ------------------ | ---------------------------------------------------------- |
@@ -169,6 +167,22 @@ Analysis will be conducted as follow:
 * At snapshot time, the framework will compute Progress quality rules for these object types.       
   * This task writes records in mytriplet_local.dss_history table, important to check in case of issue.       
 
+## Checks to be performed upon analysis - Prolint integration option
+By default the extension will search for .csv file in PROLINT_CSV folder.
+The application level extension will generate a log at following location:    
+    <LISA folder>\<application_id>\ApplicationExtensions.castlog
+
+The checks to perform are following:
+* Presence of Warnings along the log. These exceptions are also reported again at end of log as follow:
+########### Final report on rules not found in metamodel ###########
+INFO:root:MetaModel not in synch : property not found : Prolint_CustomMetrics.noundo9
+INFO:root:########### Final report on files not found in KB ###########
+INFO:root:File not found in KB (is it analyzed at all ?) : D:\CASTMS\Deploy_827\APP4\PG_UA\src\arc\serveur\not_analyzed001.p
+INFO:root:File not found in KB (is it analyzed at all ?) : D:\CASTMS\Deploy_827\APP4\PG_UA\src\cnx\triggers\aact010.t
+* Nb of rows processed : last message: Number of rows found in CSV file : 10
+
+If needed, you can run the analysis in Debug mode, in order to have more log message. This is available with **Run Analysis only**.
+
 ## Checks to be performed upon analysis
 
 As for any analysis, the following checks must be performed in order to ensure correct results:       
@@ -184,7 +198,7 @@ Internal problem.
 
 Following Warning messages are harmful in some case: you should investigate them         
 > Warning	MODULMSG ; Job execution	end of string ''' not found        
-> Warning	MODULMSG ; Job execution	File skipped : D:\CASTMS\Deploy_826\TC10\XQ\some progress source file.p
+> Warning	MODULMSG ; Job execution	File skipped : D:\CASTMS\Deploy_826\APP1\PG\some progress source file.p
 
 * Check Analysis Unit content
   * Check at least that the number of *Files which contain source code* is equal with the DMT package content (total number of files matching the Progress files extensions)
@@ -199,7 +213,8 @@ Sample AU content (accessible from CAST MS, Edit Analysis Unit, tab Execute):
 Once the analysis/snapshot generation has completed. The following objects, links will be available in CAST Enlighten/TCC.
 
 ## 5.1 Outputs
-No additional information is available
+The analysis produce objects and links in the analysis service.
+In addition, quality rules are computed and visible in CAST Dashboards.
 
 ## 5.2 Object types
 * Progress Program
@@ -219,7 +234,10 @@ No additional information is available
 * Progress Startup Program
 
 ## 5.3 Links
-<image to be added>
+The list of links could be reverse-engineered from the metamodel.xml file.
+
+<Visio image to be added>
+
 
 ## 5.4 Quality Rules
 
