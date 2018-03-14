@@ -124,7 +124,8 @@ The following table gives the complete list of technical prerequisites to be me
 Package and deliver your application (that includes source code which uses Progress 4GL or OpenEdge in the exact same way as you do for other extensions. Once the extension is installed, no further configuration changes are required before you can package your source code. Analyze your delivered application Progress 4GL or OpenEdge source code in the CAST Management Studio by creating a user defined UA job by Selecting Progress from the technology list. 
 
 ## 4.2 Analysis Strategy
-To analyze Progress 4GL or OpenEdge files, you must **create** a user defined UA analysis unit by **selecting** Progress from the technology list.
+To analyze Progress 4GL or OpenEdge files, you must **create** a user defined UA analysis unit by **selecting** Progress from the technology list.    
+In case of Prolint results integration, **a second DMT package need to be created**, by the name **PROLINT_CSV**. This name is mandatory. It must contain all .csv files (files extension is required).
 
 ## 4.3 Extension of Technology Coverage, with UA/UI
 The source code for Progress OpenEdge ABL need to be delivered with the following file extensions:
@@ -155,9 +156,13 @@ Preprocessing of source code is automated i.e. it is launched automatically befo
 
 
 ## Source preparation and analysis configuration instructions
-none.        
+        
 Progress source files will be analyzed where there live.
 
+## Prolint fullpath relocation configuration
+v2.4.0 introduce the automated relocation. However, this must be configured, thanks to **ProgressProlint.cfg** file available at root of the extension.
+Once set to your specific Prolint and AIP analysis paths, the extension will replace the folder path on the fly, to allow matching.    
+When the configuration is not correct, 100% of the files will be rejected and you will find Warning message in the body of ApplicationExtensions-20180314-102706.castlog, as well at the end of the log.
 
 ## Analysis processing
 
@@ -172,7 +177,7 @@ Analysis will be conducted as follow:
 ## Checks to be performed upon analysis - Prolint integration option
 By default the extension will search for .csv files in PROLINT_CSV folder.
 The application level extension will generate a log at following location:    
-    &lt;LISA folder&gt;\\&lt;application_id&gt;\\ApplicationExtensions.castlog   (8.2.x)
+    &lt;LISA folder&gt;\\&lt;application_id&gt;\\ApplicationExtensions.castlog   (8.2.x)    
     &lt;Log folder&gt;\\&lt;application_name&gt;\\&lt;Take_a_snapshot_of_xxx&gt;\\ApplicationExtensions-20180314-102706.castlog (8.3.x)
 
 The checks to perform are following:
