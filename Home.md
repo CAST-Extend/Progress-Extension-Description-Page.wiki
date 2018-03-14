@@ -162,15 +162,18 @@ Progress source files will be analyzed where there live.
 ## Analysis processing
 
 Analysis will be conducted as follow:       
-* The UA engine will run on the selected source code, and save Progress objects in the Analysis Service.
-  * This task produces a log file, accessible from CMS GUI, and important to check.            
-* At snapshot time, the framework will compute Progress quality rules for these object types.       
-  * This task writes records in mytriplet_local.dss_history table, important to check in case of issue.       
+* The **UA engine** will run on the selected source code, and save Progress objects in the Analysis Service.
+  * This task produces a log file, for instance in 8.3.2 UA_PG_35140-20180314-102709.castlog, accessible from CMS GUI, and important to check.
+* An **application level** extension will perform several tasks : dynamic links creation, Prolint results integration.
+  * This task produces a log file, for instance in 8.3.2 ApplicationExtensions-20180314-102706.castlog, accessible from CMS GUI, and important to check.        
+* At **snapshot time**, the framework will compute Progress quality rules for these object types.       
+  * This task writes records in mytriplet_local.**dss_history** table, important to check in case of issue.       
 
 ## Checks to be performed upon analysis - Prolint integration option
-By default the extension will search for .csv file in PROLINT_CSV folder.
+By default the extension will search for .csv files in PROLINT_CSV folder.
 The application level extension will generate a log at following location:    
-    &lt;LISA folder&gt;\<application_id>\ApplicationExtensions.castlog
+    &lt;LISA folder&gt;\\&lt;application_id&gt;\\ApplicationExtensions.castlog   (8.2.x)
+    &lt;Log folder&gt;\\&lt;application_name&gt;\\&lt;Take_a_snapshot_of_xxx&gt;\\ApplicationExtensions-20180314-102706.castlog (8.3.x)
 
 The checks to perform are following:
 * Presence of Warnings along the log. These exceptions are also reported again at end of log as follow:
