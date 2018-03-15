@@ -319,7 +319,9 @@ The list of links could be reverse-engineered from the metamodel.xml file.
 * Poor quality model (only 24 quality rules, only 2 specific rules). Could be enhanced see Possible evolutions below.
 
 ## 6.2 Possible evolutions
-* Prolint rules integration (80-100 quality rules, computed by Prolint, to be integrated automatically from .csv files to AIP) thanks to the tooling [Tooling for third party analyzer integration](https://github.com/CAST-Extend/com.castsoftware.labs.3rdparty.csv.integration/wiki) --> DONE in v2.3.0
+* Prolint rules integration (80-100 quality rules, computed by Prolint, to be integrated automatically from .csv files to AIP) thanks to the tooling [Tooling for third party analyzer integration](https://github.com/CAST-Extend/com.castsoftware.labs.3rdparty.csv.integration/wiki) --> **DONE in v2.3.0**
+* Have the scope of Prolint quality rules zeroed automatically if no .csv is provided (no Prolint results files).    
+     in V2.4.0 you have to switch the .pck delivered to InstallScripts\Common\ADG\ADG_METRIC_TREE_UA_PROGRESS-NO-PROLINT.pc_  (rename thus guy to .pck, and rename the other one to .pc_).
 * Move existing preprocessor and LanguagePattern to SDK-based parsing.
 * Move existing rules from MAv2 to SDK-based quality rules.
 * Add support of *.t files (schema trigger definition : TRIGGER PROCEDURE for ASSIGN|WRITE|DELETE ...)
