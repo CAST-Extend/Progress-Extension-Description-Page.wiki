@@ -25,7 +25,7 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 * Prolint integration - multiple CSV file support
 * Prolint integration - automatic relocation of file path (from Prolint execution folder to AIP Deploy folder)
 ## Version 2.4.1 Release Notes
-* Prolint integration - tab as CSV delimiter (2.4.0 uses semicolon)
+* Prolint integration - this release is a quick fix to use instead of 2.4.0 when CSV delimiter is tab (2.4.0 uses semicolon). A future version shall implement multiple delimiters (a choice of delimiters).
 
 ## 1.2 Use cases
 
