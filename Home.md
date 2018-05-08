@@ -318,7 +318,10 @@ The list of links could be reverse-engineered from the metamodel.xml file.
     As a consequence, alternative Progress Functions could be analyzed twice instead of once only.
 * Client/Server Links : as other UA Languages, our engine is not able to differentiate some links to Tables or Views. You must be aware that Progress OpenEdge analysis can include some false links to Progress Tables and Views.
 * Dead Code : Progress Applications are usually often used by batches. If you notice some java .jar archives or shell scripts (*.sh; *.ksh), make sure you create an according job in order to create those files in your KB and complete missing links with a Reference Finder.
-* Poor quality model (only 24 quality rules, only 2 specific rules). Could be enhanced see Possible evolutions below.
+* Poor quality model (only 24 quality rules, only 2 specific rules). Could be enhanced with Prolint results integration.
+* Unsupported special characters in Prolint integration : in case of special character, like '®', the following error will be raised :
+UnicodeEncodeError: 'charmap' codec can't encode character '\ufffd' in position 299: character maps to <undefined>
+--> action : remove the special characters from the Prolint CSV file, and rerun AIP analysis (or just the end_application in test mode from PyDev).
 
 ## 6.2 Possible evolutions
 * Prolint rules integration (80-100 quality rules, computed by Prolint, to be integrated automatically from .csv files to AIP) thanks to the tooling [Tooling for third party analyzer integration](https://github.com/CAST-Extend/com.castsoftware.labs.3rdparty.csv.integration/wiki) --> **DONE in v2.3.0**
