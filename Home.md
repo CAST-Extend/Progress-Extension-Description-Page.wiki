@@ -27,7 +27,7 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 ## Version 2.4.1 Release Notes
 * Prolint integration - this release is a **quick fix** to use instead of 2.4.0 **when CSV delimiter is tab** (2.4.0 uses semicolon as hard-coded delimiter). A future version shall implement multiple delimiters (a choice of delimiters).
 ## Version 2.4.2 Release Notes
-Upgrade to cast_upgrade_1_5_20
+* Upgrade to cast_upgrade_1_5_20
 * Prolint integration - this release is a **quick fix** to use instead of 2.4.0 **when CSV delimiter is tab**
 * Prolint integration - enhanced matching in case of mixed Unix and Windows filenames. '\\' is now equivalent to '/'.
 
