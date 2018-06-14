@@ -32,6 +32,8 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 * Prolint integration - exception management in case of invalid character in CSV file (UnicodeEncodeError)     
 * Prolint integration - enhanced matching in case of mixed Unix and Windows filenames. '/' is now normalized to '\\'.
 ## Version 2.4.3 Release Notes
+* Prolint integration - fix issue with csv.Sniffer : not used anymore.
+## Version 2.4.4 Release Notes
 * Future...
 
 ## 1.2 Use cases
