@@ -28,11 +28,12 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 * Prolint integration - this release is a **quick fix** to use instead of 2.4.0 **when CSV delimiter is tab** (2.4.0 uses semicolon as hard-coded delimiter). A future version shall implement multiple delimiters (a choice of delimiters).
 ## Version 2.4.2 Release Notes
 * Upgrade to cast_upgrade_1_5_20
-* Prolint integration - this release is a **quick fix** to use instead of 2.4.0 **when CSV delimiter is tab and CSV file contain relative path**   
+* Prolint integration - this release is a **quick fix** to use instead of 2.4.0 **when CSV delimiter is tab and CSV file contains relative path**   
 * Prolint integration - exception management in case of invalid character in CSV file (UnicodeEncodeError)     
 * Prolint integration - enhanced matching in case of mixed Unix and Windows filenames. '/' is now normalized to '\\'.
 ## Version 2.4.3 Release Notes
 * Prolint integration - fix issue with csv.Sniffer : not used anymore.
+* Prolint integration - this release is a **quick fix** to use instead of 2.4.0 **when CSV delimiter is tab and CSV file contains relative path**  
 ## Version 2.4.4 Release Notes
 * Future...
 
