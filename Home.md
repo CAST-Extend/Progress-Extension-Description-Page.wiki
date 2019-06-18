@@ -59,7 +59,9 @@ This extension provides the following support:
 | V9                 | Yes         | S.../C... : version V9.1D with patch sp8, C......./A.. BRAZIL : version v9.0B (TBC, see .r with c:\DLC90B\gui\..)   |
 | V9.1D              | Yes*      | Starting from this release, application may use ABL (Advanced Business Language) in addition to legacy file types and syntax. See below qualification questions   |
 | OpenEdge 10.1x      | Yes*   |                                      |
-| OpenEdge 10.2.b08   | Yes*   | with a Progress DB. prospect for CFA (june 2014), not tested yet OpenEdge 10.2B used at A... Labs + In use at B... |
+| OpenEdge 10.2.b08   | Yes*   | prospect for CFA (june 2014), not tested yet    
+OpenEdge 10.2B used at A... Labs    
++ In use at B... |
 | OpenEdge 11.x   | Yes*        | not tested yet   |
 | OpenEdge 11.5   | Yes*        | OpenEdge 11.5 in use A... Labs (Q4 2016)   |
 | OpenEdge 11.6   | Yes*        | not tested yet   |
