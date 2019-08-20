@@ -35,7 +35,7 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 * Prolint integration - fix issue with csv.Sniffer : not used anymore.
 * Prolint integration - this release is a **quick fix** to use instead of 2.4.0 **when CSV delimiter is tab and CSV file contains relative path**  
 ## Version 2.4.5 Release Notes
-* removed all clause ALTER FUNCTION  my_function (integer, integer, integer, integer) OWNER TO "operator";   in order to allow usage on CSS installation where admin is not 'operator', since this is a ne feature on AIP 8.3.13.    
+* removed all clause ALTER FUNCTION  my_function (integer, integer, integer, integer) OWNER TO "operator";   in order to allow usage on CSS installation where admin is not 'operator', since this is a new feature in [RN 8.3.12](https://doc.castsoftware.com/display/DOC83/Changes+or+new+features+-+8.3.12).    
 * Prolint integration : automatic detection of CSV dialect thanks to csv.Sniffer    
 ## Version 2.4.6 Release Notes
 * Future...
