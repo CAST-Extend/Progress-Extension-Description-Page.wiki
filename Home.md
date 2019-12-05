@@ -59,7 +59,7 @@ This extension provides the following support:
 | Progress Version   | Supported   | Comment             |
 | -------------      | ----------- |  ------------------ |
 | V8                 | Yes         | To be confirmed     |
-| V9                 | Yes         | S.../C... : version V9.1D with patch sp8, C......./A.. BRAZIL : version v9.0B (TBC, see .r with c:\DLC90B\gui\..)   |
+| V9                 | Yes         | S.../C... : version V9.1D with patch sp8,<br>C......./A.. BRAZIL : version v9.0B (TBC, see .r with c:\DLC90B\gui\..)   |
 | V9.1D              | Yes*      | Starting from this release, application may use ABL (Advanced Business Language) in addition to legacy file types and syntax. See below qualification questions   |
 | OpenEdge 10.1x      | Yes*   |                                      |
 | OpenEdge 10.2B   | Yes*      | OpenEdge 10.2B used at A... Labs + In use at B... |
