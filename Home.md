@@ -97,7 +97,7 @@ It relies on Universal Analyzer and Extension SDK.
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
-| CAST AIP release       | CSS2 | Oracle | Microsoft |
+| CAST AIP release       | CSS2 and CSS3 | Oracle | Microsoft |
 | -----------------------|:----:|:------:|:--------: |
 | All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
 
@@ -114,6 +114,7 @@ No additional information available
 | January 2018     | 8.2.7        | 2.3.0              |  see Ali      |
 | March 2018       | 8.3.2        | 2.4.0              |  see Arnaud   |
 | May 2018         | 8.3.2        | 2.4.x              |  see Dhiraj   |
+| Nov 2019         | 8.3.14       | 2.4.5              |  see Prabina  |
  
 # 3. Prerequisites & Installation
 
