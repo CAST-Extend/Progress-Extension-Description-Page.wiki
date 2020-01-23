@@ -93,6 +93,14 @@ The below list of checks and tests helps assess the gaps between an application 
 This extension is compatible with **all AIP versions from 7.3.6 to 8.3.4**, and will be also in future versions.
 It relies on Universal Analyzer and Extension SDK.
 
+| CAST AIP Release | has previously worked  | in version of extension|
+|:-------------------:|:---------:|:------:|
+| 8.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 2.2.6 to 2.4.5 | 
+| 8.2.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | |
+| 8.1.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | |  
+| 8.0.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | | 
+| 7.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | | 
+
 # Supported DBMS servers
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
