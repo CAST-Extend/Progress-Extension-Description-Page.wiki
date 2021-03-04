@@ -5,9 +5,40 @@ Welcome to the **Progress OpenEdge ABL** extension description page wiki!
 ***
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.
 
-# 1. Description
-This extension analyzes **Progress 4GL** aka **OpenEdge ABL** applications. The extension should be used in the following situation:
-The application boundary has Progress 4GL / OpenEdge ABL source code, but no or only very few OOABL code (see limitation below).
+# Table of content
+- [Introduction](#introduction)
+- [Release Notes](#rn)
+- [In what situation should you install this extension?](#situation)
+   - [Use Cases](#usecases)
+- [CAST AIP versions compatibility](#aipcompatibility)
+- [OpenEdge ABL versions compatibility](#oecompatibility)
+- [Qualification Process](#qualification)
+- [Supported DBMS servers](#supporteddbms)
+- [Configuration instructions](#configuration)
+- [Operation instructions](#Operation)
+   - [Source preparation and analysis configuration instructions](#preparation)
+   - [Source Preprocessing](#preprocessing)
+   - [Analysis processing](#analysis)
+   - [Checks to be performed upon analysis](#checks)
+- [What results can you expect?](#expect)
+   - [List of custom objects](#objects)
+   - [List of links between custom objects](#links)
+   - [Progress OpenEdge metamodel diagram](#diagram)
+   - [Sample graphical view in Enlighten](#graphical)
+   - [List of quality rules](#rules)
+   - [List of quality rules - per technical criteria](#rulespertc)
+- [Known issues](#KnownIssues)
+- [Limitations and potential enhancements](#limitations)
+
+
+<a name="introduction"></a>
+# Introduction 
+This extension analyzes **Progress 4GL** aka **OpenEdge ABL** applications.  
+
+<a name="situation"></a>
+# In what situation should you install this extension?
+The extension should be used in the following situations:   
+The application boundary has Progress 4GL / OpenEdge ABL source code, but no or only very few OOABL code (see limitation below).   
 
 ## 1.1 Versions
 
@@ -40,7 +71,8 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 ## Version 2.4.6 Release Notes
 * Future...
 
-## 1.2 Use cases
+<a name="usecases"></a>
+## Use cases
 
 This extension provides the following support:
 * **Knowledge Discovery** : a green tick indicates that Impact Analysis within Enlighten is supported, as far as links accuracy permits
@@ -52,9 +84,10 @@ This extension provides the following support:
 |:-------------------:|:---------:|:------:|:-------:|
 | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)| 
 
-# 2. Compatibility
+# Compatibility
 
-## 2.0 Language versions compatibility
+<a name="oecompatibility"></a>
+## Progress OpenEdge versions compatibility
 
 | Progress Version   | Supported   | Comment             |
 | -------------      | ----------- |  ------------------ |
@@ -67,14 +100,17 @@ This extension provides the following support:
 | OpenEdge 11.5   | Yes*        | OpenEdge 11.5 in use A... Labs (Q4 2016)   |
 | OpenEdge 11.6   | Yes*        | not tested yet   |
 | OpenEdge 11.7   | Yes*        | not tested yet   |
+| OpenEdge 12.0   | Yes*        | not tested yet   |
+| OpenEdge 12.1   | Yes*        | not tested yet   |
+| OpenEdge 12.2   | Yes*        | not tested yet   |
 
 Yes * : means legacy source code (Progress 4GL) is supported, but new OOABL files (classes) are not supported : you can go for a partial analysis (ignoring the .cls source code) if this makes sense in the specific context.
 
 Full list of versions at http://www.oehive.org/VersionHistory        
 + https://en.wikipedia.org/wiki/OpenEdge_Advanced_Business_Language#History
 
-
-### Qualification process
+<a name="qualification"></a>
+## Qualification process
 The language version alone is not sufficient to qualify an application for this extension, due to limitation on new syntax.
 The below list of checks and tests helps assess the gaps between an application and this extension capabilities.
 
@@ -88,7 +124,8 @@ The below list of checks and tests helps assess the gaps between an application 
 | #6     | sharing current metamodel and language pattern | For a quick test. Using UA Assistant on preprocessed source code is the best advice : allow to check for correct artifact detection, with side by side view on detected objects + links and source code                                                 |
 
 
-## 2.1 CAST AIP Compatibility
+<a name="aipcompatibility"></a>
+# CAST AIP versions compatibility
 
 This extension is compatible with **all AIP versions from 7.3.6 to 8.3.4**, and will be also in future versions.
 It relies on Universal Analyzer and Extension SDK.
@@ -101,7 +138,8 @@ It relies on Universal Analyzer and Extension SDK.
 | 8.0.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | | 
 | 7.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | | 
 
-# Supported DBMS servers
+<a name="supporteddbms"></a>
+# Supported DBMS servers (for Quality Rules)  
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
@@ -109,8 +147,6 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 | -----------------------|:----:|:------:|:--------: |
 | All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
 
-## 2.2 Other technology compatibility
-No additional information available
 
 ## 2.3 Recent implementations 
 
@@ -123,13 +159,17 @@ No additional information available
 | March 2018       | 8.3.2        | 2.4.0              |  see Arnaud   |
 | May 2018         | 8.3.2        | 2.4.x              |  see Dhiraj   |
 | Nov 2019         | 8.3.14       | 2.4.5              |  see Prabina  |
+| Sept 2020        | 8.3.14       | 2.4.5              |  see Prabina  |
  
-# 3. Prerequisites & Installation
+<a name="configuration"></a>
+# Configuration instructions
+Once registered, this extension is integrated into a manual process of a Universal Analysis.  
+Please note, this extension is NOT recognized by Console (as of 1.22), the creation of an Analys Unit must be performed manually.   
 
-## 3.1 Prerequisites
-The following table gives the complete list of technical prerequisites to be met before installing the Extension:
-
-* An installation of any compatible release of CAST AIP (see table above)
+<a name="operation"></a>
+# Operation instructions
+<a name="preparation"></a>
+## Source preparation and analysis configuration instructions
  
 ## 3.2. Installation Instructions
 * **Download** the extension from CAST Extension Downloader
@@ -242,7 +282,8 @@ Sample AU content (accessible from CAST MS, Edit Analysis Unit, tab Execute):
 
 ![Sample AU content with all object types](https://github.com/CAST-Extend/com.castsoftware.uc.progress/blob/master/PGOE_AU_content.png)
 
-# 5. What results can be expected
+<a name="expect"></a>
+# What results can you expect?
 Once the analysis/snapshot generation has completed. The following objects, links will be available in CAST Enlighten/TCC.
 
 ## 5.1 Outputs
