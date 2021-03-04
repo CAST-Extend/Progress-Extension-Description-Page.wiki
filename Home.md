@@ -290,22 +290,27 @@ Once the analysis/snapshot generation has completed. The following objects, li
 The analysis produce objects and links in the analysis service.
 In addition, quality rules are computed and visible in CAST Dashboards.
 
-## 5.2 Object types
-* Progress Program
-* Progress Procedure
-* Progress Function
-* Progress Work Table
-* Progress Global Variable
-* Progress Include File
-* Progress Temp Table
-* Progress Designer Program
-* Progress Buffer
-* Progress Database Table
-* Progress Database Table Field
-* Progress Database Table Index
-* Progress Frame
-* Progress Control Trigger
-* Progress Startup Program
+<a name="objects"></a>
+## List of custom objects
+
+| ID          | icon     | Custom object type    | 
+| ------------|:--------:|:----------------------|
+| 2067002     |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/ideal_program.ICO" alt="Program" width="32" height="32">   | Progress Program     |
+| 2067002     |     | Progress Procedure    |
+| 2067002     |     | Progress Function     |
+| 2067002     |     | Progress Work Table    |
+| 2067002     |     | Progress Global Variable     |
+| 2067002     |     | Progress Include File  |
+| 2067002     |     | Progress Temp Table    |
+| 2067002     |     | Progress Designer Program  |
+| 2067002     |     | Progress Buffer    |
+| 2067002     |     | Progress Database Table  |
+| 2067002     |     | Progress Database Table Field    |
+| 2067002     |     | Progress Database Table Index  |
+| 2067002     |     | Progress Frame    |
+| 2067002     |     | Progress Control Trigger  |
+| 2067002     |     | Progress Startup Program    |
+
 
 ## 5.3 Links
 The list of links could be reverse-engineered from the metamodel.xml file.
