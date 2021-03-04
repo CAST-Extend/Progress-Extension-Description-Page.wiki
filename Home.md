@@ -296,20 +296,20 @@ In addition, quality rules are computed and visible in CAST Dashboards.
 | ID          | icon     | Custom object type    | 
 | ------------|:--------:|:----------------------|
 | 2400004     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Progress Program     |
-| 2400005     | <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProcedure.ico" alt="Program" width="32" height="32">   | Progress Procedure    |
-| 2400006     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressFunction.ico" alt="Program" width="32" height="32">   | Progress Function     |
-| 2400007     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressWorkTable.ico" alt="Program" width="32" height="32">   | Progress Work Table    |
-| 2400009     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressGlobalVariable.ico" alt="Program" width="32" height="32">   | Progress Global Variable     |
-| 2400011     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressIncludeFile.ico" alt="Program" width="32" height="32">   | Progress Include File  |
-| 2400012     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressTempTable.ico" alt="Program" width="32" height="32">   | Progress Temp Table    |
-| 2400013     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressDesignerProgram.ICO" alt="Program" width="32" height="32">   | Progress Designer Program  |
-| 2400016     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressBuffer.ICO" alt="Program" width="32" height="32">   | Progress Buffer    |
-| 2400010     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressDatabaseTable.ICO" alt="Program" width="32" height="32">   | Progress Database Table  |
-| 2400021     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressDatabaseTableField.ICO" alt="Program" width="32" height="32">   | Progress Database Table Field    |
-| 2400022     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressDatabaseTableIndex.ICO" alt="Program" width="32" height="32">   | Progress Database Table Index  |
+| 2400005     | <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProcedure.ico" alt=Procedure" width="32" height="32">   | Progress Procedure    |
+| 2400006     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressFunction.ico" alt="Function" width="32" height="32">   | Progress Function     |
+| 2400007     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressWorkTable.ico" alt="WorkTable" width="32" height="32">   | Progress Work Table    |
+| 2400009     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressGlobalVariable.ico" alt="GlobalVariable" width="32" height="32">   | Progress Global Variable     |
+| 2400011     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressIncludeFile.ico" alt="IncludeFile" width="32" height="32">   | Progress Include File  |
+| 2400012     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressTempTable.ico" alt="TempTable" width="32" height="32">   | Progress Temp Table    |
+| 2400013     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressDesignerProgram.ICO" alt="DesignerProgram" width="32" height="32">   | Progress Designer Program  |
+| 2400016     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressBuffer.ICO" alt="Buffer" width="32" height="32">   | Progress Buffer    |
+| 2400010     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressDatabaseTable.ICO" alt="DatabaseTable" width="32" height="32">   | Progress Database Table  |
+| 2400021     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressDatabaseTableField.ICO" alt="DatabaseTableField" width="32" height="32">   | Progress Database Table Field    |
+| 2400022     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressDatabaseTableIndex.ICO" alt="DatabaseTableIndex" width="32" height="32">   | Progress Database Table Index  |
 | 2400030     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressFrame.ICO" alt="Frame" width="32" height="32">   | Progress Frame    |
 | 2400031     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressControlTrigger.ICO" alt="Trigger" width="32" height="32">   | Progress Control Trigger  |
-| 2400040     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressStartupProgram.ICO" alt="StatupProgram" width="32" height="32">   | Progress Startup Program    |
+| 2400040     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressStartProgram.ICO" alt="StartupProgram" width="32" height="32">   | Progress Startup Program    |
 
 
 ## 5.3 Links
