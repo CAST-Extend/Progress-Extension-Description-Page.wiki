@@ -296,7 +296,7 @@ In addition, quality rules are computed and visible in CAST Dashboards.
 | ID          | icon     | Custom object type    | 
 | ------------|:--------:|:----------------------|
 | 2400004     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProgram.ico" alt="Program" width="32" height="32">   | Progress Program     |
-| 2400005     | <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProcedure.ico" alt=Procedure" width="32" height="32">   | Progress Procedure    |
+| 2400005     | <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressProcedure.ico" alt="Procedure" width="32" height="32">   | Progress Procedure    |
 | 2400006     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressFunction.ico" alt="Function" width="32" height="32">   | Progress Function     |
 | 2400007     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressWorkTable.ico" alt="WorkTable" width="32" height="32">   | Progress Work Table    |
 | 2400009     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressGlobalVariable.ico" alt="GlobalVariable" width="32" height="32">   | Progress Global Variable     |
