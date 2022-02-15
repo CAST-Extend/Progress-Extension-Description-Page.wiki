@@ -101,8 +101,10 @@ This extension provides the following support:
 | OpenEdge 11.6   | Yes*        | not tested yet   |
 | OpenEdge 11.7   | Yes*        | not tested yet   |
 | OpenEdge 12.0   | Yes*        | not tested yet   |
-| OpenEdge 12.1   | Yes*        | not tested yet   |
+| OpenEdge 12.1   | Yes*        | not tested yet. GA on August 2019   |
 | OpenEdge 12.2   | Yes*        | not tested yet   |
+| OpenEdge 12.3   | Yes*        | not tested yet. [GA on Oct, 2020](https://progress-be-prod.zoominsoftware.io/bundle/openedge-whats-new/page/Whats-New-in-OpenEdge-12.3.html) |
+| OpenEdge 12.4   | Yes*        | not tested yet. [GA on July 29, 2021](https://community.progress.com/s/article/What-s-New-in-OpenEdge-12-4) |
 
 Yes * : means legacy source code (Progress 4GL) is supported, but new OOABL files (classes) are not supported : you can go for a partial analysis (ignoring the .cls source code) if this makes sense in the specific context.
 
@@ -127,7 +129,7 @@ The below list of checks and tests helps assess the gaps between an application 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with **all AIP versions from 7.3.6 to 8.3.4**, and will be also in future versions.
+This extension is compatible with **all AIP versions from 7.3.6 to 8.3.42**, and will be also in future versions.
 It relies on Universal Analyzer and Extension SDK.
 
 | CAST AIP Release | has previously worked  | in version of extension|
@@ -143,7 +145,7 @@ It relies on Universal Analyzer and Extension SDK.
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
-| CAST AIP release       | CSS2 and CSS3 | Oracle | Microsoft |
+| CAST AIP release       | CSS3 and CSS4 | Oracle | Microsoft |
 | -----------------------|:----:|:------:|:--------: |
 | All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
 
