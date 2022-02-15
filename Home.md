@@ -42,33 +42,45 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 
 ## 1.1 Versions
 
-## Version 2.2.6 Release Notes
+## Version 2.2.6 Release Notes  
+
 ## Version 2.3.0 Release Notes
 * Prolint results integration (+97 quality rules), when a PROLINT_CSV\a_prolint_results.csv file is delivered.
 * call links in end_application (restored, after loss in v2.2.6)
 * .pck fixes
 * Fixes in ProgressScope definition : repair the contextual param. not transfered in Assessment Model.
 * Fixes in Metric Tree (original Progress custom rules)
-* Fixes for Volume diags : VOL001 and LOC001
+* Fixes for Volume diags : VOL001 and LOC001   
+
 ## Version 2.4.0 Release Notes
 * Prolint integration - exception handling (file not found in KB, rule not found in metamodel,...)
 * Prolint integration - Bookmark fixed (recomputed for processor tags)
 * Prolint integration - multiple CSV file support
-* Prolint integration - automatic relocation of file path (from Prolint execution folder to AIP Deploy folder)
+* Prolint integration - automatic relocation of file path (from Prolint execution folder to AIP Deploy folder)  
+
 ## Version 2.4.1 Release Notes
-* Prolint integration - this release is a **quick fix** to use instead of 2.4.0 **when CSV delimiter is tab** (2.4.0 uses semicolon as hard-coded delimiter). A future version shall implement multiple delimiters (a choice of delimiters).
+* Prolint integration - this release is a **quick fix** to use instead of 2.4.0 **when CSV delimiter is tab** (2.4.0 uses semicolon as hard-coded delimiter). A future version shall implement multiple delimiters (a choice of delimiters).  
+
 ## Version 2.4.2 Release Notes
 * Upgrade to cast_upgrade_1_5_20
 * Prolint integration - this release is a **quick fix** to use instead of 2.4.0 **when CSV delimiter is tab and CSV file contains relative path**   
 * Prolint integration - exception management in case of invalid character in CSV file (UnicodeEncodeError)     
-* Prolint integration - enhanced matching in case of mixed Unix and Windows filenames. '/' is now normalized to '\\'.
+* Prolint integration - enhanced matching in case of mixed Unix and Windows filenames. '/' is now normalized to '\\'.  
+
 ## Version 2.4.3 Release Notes
 * Prolint integration - fix issue with csv.Sniffer : not used anymore.
 * Prolint integration - this release is a **quick fix** to use instead of 2.4.0 **when CSV delimiter is tab and CSV file contains relative path**  
+
 ## Version 2.4.5 Release Notes
 * removed all clause ALTER FUNCTION  my_function (integer, integer, integer, integer) OWNER TO "operator";   in order to allow usage on CSS installation where admin is not 'operator', since this is a new feature in [RN 8.3.12](https://doc.castsoftware.com/display/DOC83/Changes+or+new+features+-+8.3.12).    
 * Prolint integration : automatic detection of CSV dialect thanks to csv.Sniffer    
+
 ## Version 2.4.6 Release Notes
+* Removed the extraneous license file.   
+* Fixed the Master Files : IMPLQualityRules.xml is now provided, it was missing in previous releases.   
+* For QRs 2400560 and 2400562, set diagnosisValueType="no-value" (instead of integer), because no associated value is computed.  Dashboard won't display the associated value anymore (it was always 1) for those 2 QRs.   
+
+## Version 2.4.7 Release Notes
 * Future...
 
 <a name="usecases"></a>
