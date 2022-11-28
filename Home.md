@@ -81,10 +81,10 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 * For QRs 2400560 and 2400562, set diagnosisValueType="no-value" (instead of integer), because no associated value is computed.  Dashboard won't display the associated value anymore (it was always 1) for those 2 QRs.   
 
 ## Version 2.4.7 Release Notes
-* ProgressStartProgram added in ProgressInformationTracking.xml for a PoC , as all .p source files are identified as such    
+* ProgressStartProgram added in ProgressInformationTracking.xml for a PoC , as all .p source files are identified as such in case of re-analysis in same version (preprocessing in double).    
 * Fix Comment definition in ProgressInformationTracking.xml, to avoid Warning message "end of comment XXX not found", "File skipped".    
 * Fix ProgressBuffer definition in ProgressInformationTracking.xml, to detect all Buffer declarations.   
-* Moved dependancy to 8.3.0, to allow Assessment Model update at installation.    
+* Moved plugin.nuspec dependancy to AIP 8.3.0, to allow Assessment Model automatic update at installation.    
 
 ## Version 2.4.8 Release Notes
 * Future...
