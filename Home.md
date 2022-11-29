@@ -84,10 +84,11 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 * ProgressStartProgram added in ProgressInformationTracking.xml for a PoC , as all .p source files are identified as such in case of re-analysis in same version (preprocessing in double).    
 * Fix Comment definition in ProgressInformationTracking.xml, to avoid Warning message "end of comment XXX not found", "File skipped".    
 * Fix ProgressBuffer definition in ProgressInformationTracking.xml, to detect all Buffer declarations.   
-* Moved plugin.nuspec dependancy to AIP 8.3.0, to allow Assessment Model automatic update at installation.    
+* Moved plugin.nuspec dependancy to AIP 8.3.0, to allow Assessment Model automatic update at installation. 
+* SEVERE LIMITATION : the second package, PROLINT_CSV is required. Also, need to uncomment line 220 in Prolint3rdPartyIntegration.py. 
 
 ## Version 2.4.8 Release Notes
-* Future...
+* Fix of above SEVERE LIMITATION... WIP
 
 <a name="usecases"></a>
 ## Use cases
@@ -156,12 +157,12 @@ The below list of checks and tests helps assess the gaps between an application 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with **all AIP versions from 7.3.6 to 8.3.46**, and will be also in future versions.
+This extension is compatible with **all AIP versions from 8.3.3 to 8.3.48**, and will be also in future versions.
 It relies on Universal Analyzer and Extension SDK.
 
 | CAST AIP Release | has previously worked  | in version of extension|
 |:-------------------:|:---------:|:------:|
-| 8.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 2.2.6 to 2.4.5 | 
+| 8.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 2.2.6 to 2.4.7 | 
 | 8.2.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | |
 | 8.1.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | |  
 | 8.0.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | | 
@@ -189,7 +190,8 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 | May 2018         | 8.3.2        | 2.4.x              |  see Dhiraj   |
 | Nov 2019         | 8.3.14       | 2.4.5              |  see Prabina  |
 | Sept 2020        | 8.3.14       | 2.4.5              |  see Prabina  |
- 
+| November 2022    | 8.3.47       | 2.4.6 & 7          |  see Kumar P. |
+
 <a name="configuration"></a>
 # Configuration instructions
 Once registered, this extension is integrated into a manual process of a Universal Analysis.  
@@ -208,7 +210,7 @@ Please note, this extension is NOT recognized by Console (as of 2.4.0-funcrel), 
    **rename** ADG_METRIC_TREE_UA_PROGRESS+PROLINT.pck to ADG_METRIC_TREE_UA_PROGRESS+PROLINT.pc_    
    it will install only the Progress quality rules, in order to avoid the Prolint rules.
 * With Server Manager, **Manage Extension** and select the latest version of "**_Technology Extension for Progress OpenEdge ABL_**"
-* For AIP 8.0.x to 8.2.x, **Edit** Dashboard Service and **Import Assessment Model** (from CENTRAL to MNG schema)
+* For AIP 8.0.x to 8.2.x, **Edit** Dashboard Service and **Import Assessment Model** (from CENTRAL to MNGT schema)
 ** This last step is no more required with AIP 8.3+
 
 
@@ -226,12 +228,13 @@ The source code for Progress OpenEdge ABL need to be delivered with the followi
 
 | Source Type   | Required Extension|  Mandatory/Optional |  Comment                                                   |
 | ------------- | ----------------- |  ------------------ | ---------------------------------------------------------- |
-| Program Files | *.p               |                     |                                                            |
+| Program Files | *.p               |                     |.P is for batch programs                                    |
 | Program Files | *.w               |                     |.w is for GUI programs                                      |
 | Program Files | *.dp              |                     |.dp is for Designer Program                                 |
-| Program Files | *.r               |                     |.r is the object code                                       |
+| Program Files | *.r               |  Optional           |.r is the object code                                       |
 | Program Files | *.x               |                     |.x is wanted for each .dp file                              |
-| Class Files   | *.cls             |                     | OOABL - Not yet supported (as of v2.2.5)                   |
+| Forms Files   | *.f               |                     | Form layout - - Not yet supported (as of v2.4.x)           |
+| Class Files   | *.cls             |                     | OOABL - Not yet supported (as of v2.4.x)                   |
 | Compiler XREF report   | *.xref   |                     | 1 .xref per .p .w and .dp program. Used to draw additional link.     Note : .xref.xml (available since 10.1B) are not managed                                                     |
 | Database Files| *.df              |                     | 1 .df file per schema                                      |
 | StartUp procedures files          | *.su   | Optional   |   |
@@ -243,7 +246,7 @@ The source code for Progress OpenEdge ABL need to be delivered with the followi
 | Include Files                     | *.in1  |            |   |
 | Global Variables                  | *.var  | Optional   |   |
 
-**Note** : unlisted file extensions will be ignored. A proper check need to be performed for each initial onboarding. If needed, and if applicable (same nature/syntax), an automated renaming of should be performed (in order to take into account content of files with unlisted extension, thanks to renaming to a supported extension). 
+**Note** : unlisted and unsupported file extensions will be ignored. A proper check need to be performed for each initial onboarding. If needed, and if applicable (same nature/syntax), an automated renaming of should be performed (in order to take into account content of files with unlisted extension, thanks to renaming to a supported extension). 
 
 ### Pre-processors for UAs/UIs
 Preprocessing of source code is automated i.e. it is launched automatically before analysis.
@@ -251,7 +254,7 @@ Preprocessing of source code is automated i.e. it is launched automatically befo
 
 ## Source preparation and analysis configuration instructions
         
-Progress source files will be analyzed where there live.
+Progress source files will be analyzed where they live.
 
 ## Prolint fullpath relocation configuration
 v2.4.0 introduce the automated relocation. However, this must be configured, thanks to **ProgressProlint.cfg** file available at root of the extension.
@@ -345,7 +348,7 @@ In addition, quality rules are computed and visible in CAST Dashboards.
 ## 5.3 Links
 The list of links could be reverse-engineered from the metamodel.xml file.
 
-<Visio image to be added>
+<Visio image TOBE DESIGNED and then ADDED>
 
 <a name="rules"></a>
 ## 5.4 Quality Rules
@@ -442,6 +445,7 @@ parameter)
 * Move existing rules from MAv2 to SDK-based quality rules.
 * Add support of *.t files (schema trigger definition : TRIGGER PROCEDURE for ASSIGN|WRITE|DELETE ...)
 * Determine automatically which character is the delimiter for Prolint CSV files. (it is hard-coded for now).
+* Add support of *.f files, see https://docs.progress.com/ru-RU/bundle/openedge-database-tools-117/page/FORM-Statement-option.html
 
 # 7. Components Present in the Package
 The following list indicates all the elements/components of the technical package.
