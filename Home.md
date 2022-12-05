@@ -87,8 +87,15 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 * Moved plugin.nuspec dependancy to AIP 8.3.0, to allow Assessment Model automatic update at installation. 
 * SEVERE LIMITATION : the second package, PROLINT_CSV is required. Also, need to uncomment line 220 in Prolint3rdPartyIntegration.py. 
 
-## Version 2.4.8 Release Notes
-* Fix of above SEVERE LIMITATION... WIP
+## Version 2.4.8 Release Notes (INTERNAL release)
+* Fix of above SEVERE LIMITATIONS... WIP
+* WARNING: Second DMT package is still required. Failure will lead to end_application Traceback, so no processing   
+
+## Version 2.4.9 Release Notes (INTERNAL release)
+* Restrict referLink (from Program/Function/Procedure/Include to Buffer) to the source_file   
+
+## Version 2.4.10 Release Notes (INTERNAL release)
+* Replace wrong staticLink with matchLink for Buffer FOR Table syntax   
 
 <a name="usecases"></a>
 ## Use cases
