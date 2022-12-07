@@ -128,12 +128,12 @@ This extension provides the following support:
 | OpenEdge 11.7   | Yes*        | not tested yet   |
 | OpenEdge 12.0   | Yes*        | not tested yet   |
 | OpenEdge 12.1   | Yes*        | not tested yet. GA on August 2019   |
-| OpenEdge 12.2 (LTS)   | Yes*        | not tested yet   |
+| OpenEdge 12.2 (LTS)   | Yes*  | not tested yet   |
 | OpenEdge 12.3   | Yes*        | not tested yet. [GA on Oct, 2020](https://progress-be-prod.zoominsoftware.io/bundle/openedge-whats-new/page/Whats-New-in-OpenEdge-12.3.html) |
 | OpenEdge 12.4   | Yes*        | not tested yet. [GA on July 29, 2021](https://community.progress.com/s/article/What-s-New-in-OpenEdge-12-4) |
 | OpenEdge 12.5   | Yes*        | not tested yet. [GA on Feb 2022](https://docs.progress.com/fr-FR/bundle/openedge-whats-new/page/Whats-New-in-OpenEdge-12.5.html) |
 
-Yes * : means legacy source code (Progress 4GL) is supported, but new OOABL files (classes) are not supported : you can go for a partial analysis (ignoring the .cls source code) if this makes sense in the specific context.
+Yes * : means legacy source code (Progress 4GL) is supported, but new OOABL files (classes) are not supported : you can go for a partial analysis (ignoring the .cls source code) if this makes sense in the specific context.  
 
 Full list of versions at http://www.oehive.org/VersionHistory        
 + https://en.wikipedia.org/wiki/OpenEdge_Advanced_Business_Language#History
@@ -169,7 +169,7 @@ It relies on Universal Analyzer and Extension SDK.
 
 | CAST AIP Release | has previously worked  | in version of extension|
 |:-------------------:|:---------:|:------:|
-| 8.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 2.2.6 to 2.4.7 | 
+| 8.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 2.2.6 to 2.4.10 | 
 | 8.2.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | |
 | 8.1.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | |  
 | 8.0.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | | 
@@ -197,7 +197,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 | May 2018         | 8.3.2        | 2.4.x              |  see Dhiraj   |
 | Nov 2019         | 8.3.14       | 2.4.5              |  see Prabina  |
 | Sept 2020        | 8.3.14       | 2.4.5              |  see Prabina  |
-| November 2022    | 8.3.47       | 2.4.6 & 7          |  see Kumar P. |
+| November 2022    | 8.3.47       | 2.4.6,7,8,9,10    |  see Kumar P. |
 
 <a name="configuration"></a>
 # Configuration instructions
@@ -240,10 +240,11 @@ The source code for Progress OpenEdge ABL need to be delivered with the followi
 | Program Files | *.dp              |                     |.dp is for Designer Program                                 |
 | Program Files | *.r               |  Optional           |.r is the object code                                       |
 | Program Files | *.x               |                     |.x is wanted for each .dp file                              |
-| Forms Files   | *.f               |                     | Form layout - - Not yet supported (as of v2.4.x)           |
-| Class Files   | *.cls             |                     | OOABL - Not yet supported (as of v2.4.x)                   |
-| Compiler XREF report   | *.xref   |                     | 1 .xref per .p .w and .dp program. Used to draw additional link.     Note : .xref.xml (available since 10.1B) are not managed                                                     |
+| Frame/Forms Files| *.f            | Not supported       |.f is an include file for Frame or Form layout - Not yet supported (as of v2.4.x) |
+| Class Files   | *.cls             | Not supported       | OOABL - Not yet supported (as of v2.4.x)                   |
+| Compiler XREF report | *.xref     |                     | 1 .xref per .p .w and .dp program. Used to draw additional link. Note : .xref.xml (available since 10.1B) are not managed |
 | Database Files| *.df              |                     | 1 .df file per schema                                      |
+| Trigger Files | *.t               | Not supported       |schema trigger definition : TRIGGER PROCEDURE for ASSIGN|WRITE|DELETE ...|
 | StartUp procedures files          | *.su   | Optional   |   |
 | Include Files                     | *.i    |            |   |
 | Include Files                     | *.ic   |            |   |
@@ -452,7 +453,8 @@ parameter)
 * Move existing rules from MAv2 to SDK-based quality rules.
 * Add support of *.t files (schema trigger definition : TRIGGER PROCEDURE for ASSIGN|WRITE|DELETE ...)
 * Determine automatically which character is the delimiter for Prolint CSV files. (it is hard-coded for now).
-* Add support of *.f files, see https://docs.progress.com/ru-RU/bundle/openedge-database-tools-117/page/FORM-Statement-option.html
+* Add support of *.f files, a kind of include file   
+* Add support for Form declaration, see https://docs.progress.com/ru-RU/bundle/openedge-database-tools-117/page/FORM-Statement-option.html
 
 # 7. Components Present in the Package
 The following list indicates all the elements/components of the technical package.
