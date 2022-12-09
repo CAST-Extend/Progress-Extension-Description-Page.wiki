@@ -97,6 +97,14 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 ## Version 2.4.10 Release Notes (INTERNAL release)
 * Replace wrong staticLink with matchLink for Buffer FOR Table syntax   
 
+## Version 2.4.10 Release Notes (INTERNAL release)
+* More fixes in LanguagePattern   
+
+## Version 2.4.11 Release Notes
+* New identification for Program, Procedure and Function name : no '.' in the name. This fix the callee for several callLink, callProgLink, ...
+* Enhanced identification of Progress Frame  
+* Complete overhaul of C/S links : referXXX links for source file scope, and useXXX links for Database access.
+
 <a name="usecases"></a>
 ## Use cases
 
