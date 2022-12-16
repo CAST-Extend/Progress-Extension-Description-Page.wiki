@@ -107,6 +107,10 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 * New identification for Program, Procedure and Function name : no '.' in the name. This fix the callee for several callLink, callProgLink, ...
 * Enhanced identification of Progress Frame  
 
+## Version 2.4.13 Release Notes
+* Restrict referLink from ProgressControlTrigger, in addition the Program/Function/Procedure/Include) to ProgressBuffer to the source_file scope   
+* some more fix before the demo ? TBC   
+
 
 <a name="usecases"></a>
 ## Use cases
