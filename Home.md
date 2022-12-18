@@ -109,7 +109,8 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 
 ## Version 2.4.13 Release Notes
 * Restrict referLink from ProgressControlTrigger, in addition the Program/Function/Procedure/Include) to ProgressBuffer to the source_file scope   
-* some more fix before the demo ? TBC   
+* Fix prototypeLink regexp, making it case-insensitive and valid for IN FRAME and WITH FRAME statements.   
+* Restrict prototypeLink  for the 5 types CallerLinkable.   
 
 
 <a name="usecases"></a>
