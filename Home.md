@@ -139,9 +139,9 @@ This extension provides the following support:
 | OpenEdge 10.1x      | Yes*   |                                      |
 | OpenEdge 10.2B   | Yes*      | OpenEdge 10.2B used at A... Labs + In use at B... |
 | OpenEdge 11.x   | Yes*        | not tested yet   |
-| OpenEdge 11.5   | Yes*        | OpenEdge 11.5 in use A... Labs (Q4 2016)   |
+| OpenEdge 11.5   | Yes*        | OpenEdge 11.5 in use at A... Labs (Q4 2016)   |
 | OpenEdge 11.6   | Yes*        | not tested yet   |
-| OpenEdge 11.7   | Yes*        | not tested yet   |
+| OpenEdge 11.7   | Yes         | OpenEdge 11.7 in use at I.. Lu..... (Q4 2022)   |
 | OpenEdge 12.0   | Yes*        | not tested yet   |
 | OpenEdge 12.1   | Yes*        | not tested yet. GA on August 2019   |
 | OpenEdge 12.2 (LTS)   | Yes*  | not tested yet   |
@@ -185,7 +185,7 @@ It relies on Universal Analyzer and Extension SDK.
 
 | CAST AIP Release | has previously worked  | in version of extension|
 |:-------------------:|:---------:|:------:|
-| 8.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 2.2.6 to 2.4.10 | 
+| 8.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 2.2.6 to 2.4.13 | 
 | 8.2.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | |
 | 8.1.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | |  
 | 8.0.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | | 
@@ -213,7 +213,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 | May 2018         | 8.3.2        | 2.4.x              |  see Dhiraj   |
 | Nov 2019         | 8.3.14       | 2.4.5              |  see Prabina  |
 | Sept 2020        | 8.3.14       | 2.4.5              |  see Prabina  |
-| November 2022    | 8.3.47       | 2.4.6,7,8,9,10    |  see Kumar P. |
+| November 2022    | 8.3.47,48    | 2.4.6,...13        |  see Kumar P. |
 
 <a name="configuration"></a>
 # Configuration instructions
@@ -439,9 +439,9 @@ It is now also available in com.castsoftware.uc.progress\MasterFiles\ folder, pa
 # 6. Known Limitations
 
 ## 6.1 Limitations
-* **OOABL** is not supported. Source code (.cls source files) will be ignored.
-* LoC metric is affected in case of .xref analysis (counted as regular code inside the .p, .w and .i source files)
-* Preprocessor adds tags at each run analysis on same application version : **only `Add version` action is supported**
+* **OOABL** is not supported. Source code (.cls source files) will be ignored.  
+* Preprocessor adds tags at each run analysis on same application version : **only `Add version` action is supported**  
+* LoC metric is affected in case of .xref analysis (counted as regular code inside the .p, .w and .i source files)  
 * **Preprocessor directives** are not supported.
      This includes : [&IF, &THEN, &ELSEIF, &ELSE, and &ENDIF preprocessor directives](https://documentation.progress.com/output/ua/OpenEdge_latest/index.html#page/dvref%2F-if%2C--then%2C--elseif%2C--else%2C-and--endif-preproces.html%23)
                      [&SCOPED-DEFINE preprocessor directive](https://documentation.progress.com/output/ua/OpenEdge_latest/index.html#page/dvref%2F-scoped-define-preprocessor-directive.html%23)
@@ -470,7 +470,9 @@ parameter)
 * Add support of *.t files (schema trigger definition : TRIGGER PROCEDURE for ASSIGN|WRITE|DELETE ...)
 * Determine automatically which character is the delimiter for Prolint CSV files. (it is hard-coded for now).
 * Add support of *.f files, a kind of include file   
-* Add support for Form declaration, see https://docs.progress.com/ru-RU/bundle/openedge-database-tools-117/page/FORM-Statement-option.html
+* Add support for Form declaration, see https://docs.progress.com/ru-RU/bundle/openedge-database-tools-117/page/FORM-Statement-option.html   
+* Get rid of the 2nd DMT package requirement: in the case of no .CSV, we want to avoid to create this package.    
+* Support REST and SOAP services calls   
 
 # 7. Components Present in the Package
 The following list indicates all the elements/components of the technical package.
