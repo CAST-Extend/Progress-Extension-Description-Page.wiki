@@ -384,7 +384,9 @@ In addition, quality rules are computed and visible in CAST Dashboards.
 
 <a name="links"></a>
 ## 5.3 Links
-The list of links could be reverse-engineered from the metamodel.xml file.
+
+![](https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/Screenshot%202024-05-06%20115537.jpg)
+
 
 <Visio image TOBE DESIGNED and then ADDED>
 
