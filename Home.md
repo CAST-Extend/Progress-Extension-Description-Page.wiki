@@ -112,6 +112,11 @@ The application boundary has Progress 4GL / OpenEdge ABL source code, but no or 
 * Fix prototypeLink regexp, making it case-insensitive and valid for IN FRAME and WITH FRAME statements.   
 * Restrict prototypeLink  for the 5 types CallerLinkable.   
 
+## Version 2.4.14 Release Notes
+* An object is created for CLS file
+* Link is created between Namespace in CLS file and .Net namespace object.   
+* Link is created between Proxygen file and Progress/.net class.  
+
 
 <a name="usecases"></a>
 ## Use cases
@@ -185,7 +190,7 @@ It relies on Universal Analyzer and Extension SDK.
 
 | CAST AIP Release | has previously worked  | in version of extension|
 |:-------------------:|:---------:|:------:|
-| 8.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 2.2.6 to 2.4.13 | 
+| 8.3.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | 2.2.6 to 2.4.14 | 
 | 8.2.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | |
 | 8.1.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | |  
 | 8.0.x | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | | 
@@ -214,6 +219,8 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 | Nov 2019         | 8.3.14       | 2.4.5              |  see Prabina  |
 | Sept 2020        | 8.3.14       | 2.4.5              |  see Prabina  |
 | November 2022    | 8.3.47,48    | 2.4.6,...13        |  see Kumar P. |
+| April 2024    | 8.3.57    | 2.4.14       |  see Smitha |
+
 
 <a name="configuration"></a>
 # Configuration instructions
@@ -257,7 +264,7 @@ The source code for Progress OpenEdge ABL need to be delivered with the followi
 | Program Files | *.r               |  Optional           |.r is the object code                                       |
 | Program Files | *.x               |                     |.x is wanted for each .dp file                              |
 | Frame/Forms Files| *.f            | Not supported       |.f is an include file for Frame or Form layout - Not yet supported (as of v2.4.x) |
-| Class Files   | *.cls             | Not supported       | OOABL - Not yet supported (as of v2.4.x)                   |
+| Class Files   | *.cls             | Partially supported       | CLS object, ABLNetNameSpace,ABLInterface                  |
 | Compiler XREF report | *.xref     |                     | 1 .xref per .p .w and .dp program. Used to draw additional link. Note : .xref.xml (available since 10.1B) are not managed |
 | Database Files| *.df              |                     | 1 .df file per schema                                      |
 | Trigger Files | *.t               | Not supported       |schema trigger definition : TRIGGER PROCEDURE for ASSIGN|WRITE|DELETE ...|
@@ -269,6 +276,7 @@ The source code for Progress OpenEdge ABL need to be delivered with the followi
 | Include Files                     | *.im   |            |   |
 | Include Files                     | *.in1  |            |   |
 | Global Variables                  | *.var  | Optional   |   |
+| Proxygen File | *.xpxg              |                     |                                  |
 
 **Note** : unlisted and unsupported file extensions will be ignored. A proper check need to be performed for each initial onboarding. If needed, and if applicable (same nature/syntax), an automated renaming of should be performed (in order to take into account content of files with unlisted extension, thanks to renaming to a supported extension). 
 
@@ -336,7 +344,7 @@ In case of mismatch, there is likely a parsing error.
     
 Sample AU content (accessible from CAST MS, Edit Analysis Unit, tab Execute):
 
-![Sample AU content with all object types](https://github.com/CAST-Extend/com.castsoftware.uc.progress/blob/master/PGOE_AU_content.png)
+![Sample AU content with all object types](https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/Screenshot%202024-05-06%20111316.jpg)
 
 <a name="expect"></a>
 # What results can you expect?
@@ -366,6 +374,12 @@ In addition, quality rules are computed and visible in CAST Dashboards.
 | 2400030     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressFrame.ICO" alt="Frame" width="32" height="32">   | Progress Frame    |
 | 2400031     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressControlTrigger.ICO" alt="Trigger" width="32" height="32">   | Progress Control Trigger  |
 | 2400040     |  <img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ProgressStartProgram.ICO" alt="StartupProgram" width="32" height="32">   | Progress Startup Program    |
+|2400041|<img src="https://github.com/CAST-Extend/Progress-Extension-Description-Page/blob/master/ProgressProxygenFile.ico" alt="ProgressProxygenFile" width="32" height="32">   |ProgressProxygenFile|
+|2400042|<img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/CalltoProgressProcedure.ico" alt="CalltoProgressProcedure" width="32" height="32">   |CalltoProgressProcedure|
+|2400043|<img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ABLClass.ICO" alt="ABLClass" width="32" height="32">   |ABLClass|
+|2400044|<img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ABLNetNameSpace.ICO" alt="ABLNetNameSpace" width="32" height="32">   |ABLNetNameSpace|
+|2400045|<img src="https://raw.githubusercontent.com/CAST-Extend/Progress-Extension-Description-Page/master/ABLInterface.ICO" alt="ABLInterface" width="32" height="32">   |ABLInterface|
+
 
 
 <a name="links"></a>
@@ -439,7 +453,7 @@ It is now also available in com.castsoftware.uc.progress\MasterFiles\ folder, pa
 # 6. Known Limitations
 
 ## 6.1 Limitations
-* **OOABL** is not supported. Source code (.cls source files) will be ignored.  
+* **OOABL** is partially supported.  
 * Preprocessor adds tags at each run analysis on same application version : **only `Add version` action is supported**  
 * LoC metric is affected in case of .xref analysis (counted as regular code inside the .p, .w and .i source files)  
 * **Preprocessor directives** are not supported.
